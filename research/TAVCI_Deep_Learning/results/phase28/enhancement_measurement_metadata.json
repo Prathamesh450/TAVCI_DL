@@ -1,0 +1,33 @@
+{
+  "schema": "tavci-phase28-enhancement-measurement-run-v1",
+  "created_at_utc": "2026-12-26T21:05:59.325841+00:00",
+  "source_dataset": "Open Images V4 validation with Open Images Localized Narratives validation captions",
+  "source_manifest_sha256": "db3eedb2214274bdc6ef2e1e57b31c4d6ec149ba36af59f954f666287fce24ca",
+  "processed_manifest_sha256": "8c2806e780891075634436ca23423b4b248b99d88d3d859192b26c3c95373e29",
+  "measurement_jsonl_sha256": "551a5ebb6fc468051dbd40efe99cbef13d79988004e1dbad2b4dd088f8d7acab",
+  "measurement_rows": 2500,
+  "measured_samples": 500,
+  "views_per_sample": [
+    "input",
+    "denoising",
+    "sharpening",
+    "brightness_contrast",
+    "gamma"
+  ],
+  "device": "cuda; NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.14.1+cu126",
+  "transformers_version": "5.22.1",
+  "owl_model": {
+    "id": "google/owlv2-base-patch16-ensemble",
+    "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "detector_threshold": 0.1
+  },
+  "clip_model": {
+    "id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "object_score": "micro F1 over positively annotated Open Images classes; greedy one-to-one IoU >= 0.5; unlabelled classes omitted",
+  "clip_score": "mean cosine similarity over Localized Narratives references mapped linearly from [-1,1] to [0,1]",
+  "benefit_target": "0.5 * (enhanced_object_f1 - input_object_f1 + enhanced_clip_similarity - input_clip_similarity)",
+  "ground_truth": "no human claim labels; these frozen-model measurements are DA-CNN proxy targets only"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "tavci-standard-cpu-runtime-policy-v1",
+  "policy_id": "tavci-standard-cpu-nonresearch-v1",
+  "scope": {
+    "analysis_mode": "standard",
+    "execution_device": "cpu",
+    "remote_inference": false,
+    "cuda_required": false,
+    "research_output": false
+  },
+  "minimum_available_ram_gib": 3.0,
+  "windows_ram_reserve_gib": 3.0,
+  "critical_commit_pressure_percent": 95.0,
+  "reserve_is_not_subtracted_twice": true,
+  "maximum_inflight_requests": 1,
+  "maximum_resource_telemetry_age_seconds": 30,
+  "require_gpu_vram_measurement": false,
+  "require_cuda_attestation": false,
+  "require_local_files_only": true,
+  "maximum_image_pixels": 40000000,
+  "maximum_context_tokens": 2048,
+  "request_timeout_seconds": 120,
+  "automatic_retry": false
+}

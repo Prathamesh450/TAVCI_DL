@@ -1,0 +1,46 @@
+{
+  "cached_caption_rows": 1147,
+  "caption_model_id": "HuggingFaceTB/SmolVLM-Instruct",
+  "complete_image_families": 229,
+  "feature_eligibility_filter_used_labels": false,
+  "limitation": "Only the first image families reached by the resumable caption collector are included. Their image IDs were ordered by the label-free image manifest, not sampled from the complete 500-family population. Results are exploratory and should be replicated on the full frozen RePOPE manifest.",
+  "manifest": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\data\\frozen_repope_caption_subset.jsonl",
+  "manifest_sha256": "6d8ebffd856b5d3a55939ecc2d3bdba1de1ffbd20911808833cdb3f05f7ff7d4",
+  "rows": 2201,
+  "schema": "tavci-phase31-repope-caption-complete-subset-v1",
+  "source_captions": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\features\\repope_caption_cache\\captions.jsonl",
+  "source_frozen_manifest": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\data\\frozen_repope_manifest.jsonl",
+  "split_counts": {
+    "calibration": {
+      "correct": 54,
+      "families": 24,
+      "incorrect": 172,
+      "rows": 226
+    },
+    "test": {
+      "correct": 79,
+      "families": 32,
+      "incorrect": 224,
+      "rows": 303
+    },
+    "train": {
+      "correct": 344,
+      "families": 136,
+      "incorrect": 971,
+      "rows": 1315
+    },
+    "validation": {
+      "correct": 84,
+      "families": 37,
+      "incorrect": 273,
+      "rows": 357
+    }
+  },
+  "views_required": [
+    "brightness_contrast",
+    "denoised",
+    "gamma",
+    "original",
+    "sharpened"
+  ]
+}

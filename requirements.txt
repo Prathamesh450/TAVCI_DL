@@ -1,0 +1,23 @@
+# MANDATORY runtime dependencies (enough for the captioning/verification core and scripts/smoke_test_local.py).
+# Install PyTorch + torchvision FIRST with the official wheel for your machine (see docs/INSTALLATION.md), then:
+#     pip install -r requirements.txt
+#
+# Optional groups included in this submission:
+#     requirements/ui.txt        Streamlit app + plots           (pip install -r requirements/ui.txt)
+#     requirements/gpu.txt       bitsandbytes 4-/8-bit loading    (NVIDIA GPU; needed for the 8 GB laptop preset)
+#     requirements/eval.txt      COCO caption metrics, tqdm, dataset export
+#     requirements/dev.txt       pytest (+ Krippendorff cross-check)
+#
+# torch / torchvision are deliberately not listed here: choose a CPU or CUDA wheel deliberately.
+# torchvision IS required: recent transformers' Qwen2-VL image/video processors need it.
+
+transformers==5.22.1
+huggingface_hub>=1.0,<3
+tokenizers>=0.22
+safetensors>=0.5
+accelerate>=1.0           # device_map / quantized loading
+numpy>=1.26
+pillow>=10.0
+opencv-python-headless>=4.8
+psutil>=5.9                # RAM figures in the memory monitor and smoke test
+requests>=2.31             # local HTTP-compatible adapters and utility clients

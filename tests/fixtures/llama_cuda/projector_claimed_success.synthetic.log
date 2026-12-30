@@ -1,0 +1,2 @@
+loading multimodal projector 'fixture/mmproj.gguf'
+multimodal projector allocated on CUDA0

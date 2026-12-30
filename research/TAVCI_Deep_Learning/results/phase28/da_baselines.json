@@ -1,0 +1,173 @@
+{
+  "fixed_rule": {
+    "accuracy": 0.4087912087912088,
+    "confusion_matrix": [
+      [
+        24,
+        1,
+        9,
+        1,
+        0
+      ],
+      [
+        46,
+        32,
+        27,
+        0,
+        0
+      ],
+      [
+        18,
+        6,
+        81,
+        0,
+        0
+      ],
+      [
+        33,
+        0,
+        27,
+        45,
+        0
+      ],
+      [
+        70,
+        3,
+        13,
+        15,
+        4
+      ]
+    ],
+    "n": 455,
+    "per_class": {
+      "0": {
+        "f1": 0.21238938053097345,
+        "precision": 0.1256544502617801,
+        "recall": 0.6857142857142857,
+        "support": 35
+      },
+      "1": {
+        "f1": 0.435374149659864,
+        "precision": 0.7619047619047619,
+        "recall": 0.3047619047619048,
+        "support": 105
+      },
+      "2": {
+        "f1": 0.6183206106870229,
+        "precision": 0.5159235668789809,
+        "recall": 0.7714285714285715,
+        "support": 105
+      },
+      "3": {
+        "f1": 0.5421686746987953,
+        "precision": 0.7377049180327869,
+        "recall": 0.42857142857142855,
+        "support": 105
+      },
+      "4": {
+        "f1": 0.07339449541284404,
+        "precision": 1.0,
+        "recall": 0.0380952380952381,
+        "support": 105
+      }
+    }
+  },
+  "fixed_rule_thresholds": {
+    "blur_laplacian_variance_below": 30,
+    "low_contrast_p95_p5_below": 52,
+    "low_light_mean_gray_below": 90,
+    "noise_residual_std_above": 13
+  },
+  "image_statistics_features": [
+    "gray mean",
+    "gray standard deviation",
+    "p95-p5 range",
+    "Laplacian variance",
+    "Gaussian residual standard deviation",
+    "mean RGB range",
+    "dark-pixel fraction",
+    "bright-pixel fraction"
+  ],
+  "image_statistics_logistic_regression": {
+    "accuracy": 0.7406593406593407,
+    "confusion_matrix": [
+      [
+        14,
+        3,
+        3,
+        9,
+        6
+      ],
+      [
+        6,
+        89,
+        7,
+        0,
+        3
+      ],
+      [
+        6,
+        5,
+        72,
+        14,
+        8
+      ],
+      [
+        12,
+        0,
+        7,
+        72,
+        14
+      ],
+      [
+        4,
+        2,
+        0,
+        9,
+        90
+      ]
+    ],
+    "n": 455,
+    "per_class": {
+      "0": {
+        "f1": 0.3636363636363636,
+        "precision": 0.3333333333333333,
+        "recall": 0.4,
+        "support": 35
+      },
+      "1": {
+        "f1": 0.8725490196078433,
+        "precision": 0.898989898989899,
+        "recall": 0.8476190476190476,
+        "support": 105
+      },
+      "2": {
+        "f1": 0.7422680412371134,
+        "precision": 0.8089887640449438,
+        "recall": 0.6857142857142857,
+        "support": 105
+      },
+      "3": {
+        "f1": 0.6889952153110047,
+        "precision": 0.6923076923076923,
+        "recall": 0.6857142857142857,
+        "support": 105
+      },
+      "4": {
+        "f1": 0.7964601769911505,
+        "precision": 0.743801652892562,
+        "recall": 0.8571428571428571,
+        "support": 105
+      }
+    }
+  },
+  "image_statistics_severity_ridge": {
+    "mae": 0.17367562503185008,
+    "mse": 0.045353734298418436,
+    "n": 455
+  },
+  "schema": "tavci-phase28-dacnn-baselines-v1",
+  "test_samples": 455,
+  "test_source_families": 35,
+  "train_samples": 2028
+}

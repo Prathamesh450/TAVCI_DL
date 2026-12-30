@@ -1,0 +1,78 @@
+{
+  "max_images_per_run": 1,
+  "base_call_budget": 8,
+  "enhancement_extra_call_budget": 4,
+  "tavci_extra_call_budget": 4,
+  "targeted_inspection_call_budget": 4,
+  "tavci_candidate_extra_call_budget": 4,
+  "targeted_claim_limit": 1,
+  "transformations": [
+    "denoised",
+    "sharpened",
+    "brightness_contrast",
+    "gamma"
+  ],
+  "gguf_dir": "models/gguf",
+  "port": 8091,
+  "context_size": 2048,
+  "gpu_layers": 99,
+  "mmproj_offload": true,
+  "parallel": 1,
+  "windows_ram_reserve_gib": 3.0,
+  "inference_operating_headroom_gib": 1.0,
+  "minimum_available_ram_gib": 4.0,
+  "minimum_free_vram_gib": 2.0,
+  "require_cuda": true,
+  "selector_algorithm_id": "tavci-claim-priority",
+  "selector_algorithm_version": "1.0.0",
+  "selector_weights": {
+    "cross_view_conflict": 5,
+    "transformation_only_appearance": 4,
+    "disappearance": 3,
+    "original_uncertainty": 2,
+    "claim_importance": 2,
+    "inspectability": 1,
+    "original_localization": 1
+  },
+  "uncertainty_selector_weights": {
+    "original_uncertainty": 3,
+    "claim_importance": 2,
+    "inspectability": 1,
+    "original_localization": 1
+  },
+  "random_seed": 17,
+  "include_all_eligible_reference": false,
+  "evidence_provider_policy": "ranking_only",
+  "evidence_provider_configuration": {
+    "owlv2": {
+      "enabled": false,
+      "device": "cpu",
+      "estimated_host_ram_gib": 1.2,
+      "estimated_gpu_vram_gib": 1.2
+    },
+    "clip": {
+      "enabled": false,
+      "device": "cpu",
+      "estimated_host_ram_gib": 0.7,
+      "estimated_gpu_vram_gib": 0.7
+    },
+    "ocr": {
+      "enabled": false,
+      "lang": "en",
+      "local_model_dirs": {},
+      "estimated_host_ram_gib": 0.8,
+      "estimated_gpu_vram_gib": 0.0
+    },
+    "distinct_vlm": {
+      "enabled": false,
+      "model": "smolvlm",
+      "device": "cpu",
+      "estimated_host_ram_gib": 1.5,
+      "estimated_gpu_vram_gib": 2.0
+    }
+  },
+  "llama_cpp_expected_alias": "tavci-qwen2.5-vl-3b",
+  "cuda_minimum_actual_gpu_layers": 1,
+  "llama_cpp_runtime_evidence_policy": "attested_external_server_logs_v1",
+  "cuda_require_full_model_offload": true
+}

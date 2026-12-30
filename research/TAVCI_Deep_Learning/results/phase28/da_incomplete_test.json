@@ -1,0 +1,88 @@
+{
+  "checkpoint_benefit_label_count_train": 0,
+  "checkpoint_research_eligible": false,
+  "degradation_classification": {
+    "accuracy": 0.6043956043956044,
+    "confusion_matrix": [
+      [
+        0,
+        18,
+        3,
+        14,
+        0
+      ],
+      [
+        0,
+        62,
+        10,
+        33,
+        0
+      ],
+      [
+        0,
+        13,
+        89,
+        1,
+        2
+      ],
+      [
+        0,
+        54,
+        9,
+        42,
+        0
+      ],
+      [
+        0,
+        17,
+        1,
+        5,
+        82
+      ]
+    ],
+    "n": 455,
+    "per_class": {
+      "0": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 35
+      },
+      "1": {
+        "f1": 0.4609665427509294,
+        "precision": 0.3780487804878049,
+        "recall": 0.5904761904761905,
+        "support": 105
+      },
+      "2": {
+        "f1": 0.8202764976958524,
+        "precision": 0.7946428571428571,
+        "recall": 0.8476190476190476,
+        "support": 105
+      },
+      "3": {
+        "f1": 0.42000000000000004,
+        "precision": 0.4421052631578947,
+        "recall": 0.4,
+        "support": 105
+      },
+      "4": {
+        "f1": 0.8677248677248677,
+        "precision": 0.9761904761904762,
+        "recall": 0.780952380952381,
+        "support": 105
+      }
+    }
+  },
+  "enhancement_benefit": {
+    "n": 0,
+    "status": "not_measured_no_measured_benefit_labels"
+  },
+  "evaluation_split": "test",
+  "severity": {
+    "mae": 0.19422610166308643,
+    "mse": 0.0519871818884399,
+    "n": 455
+  },
+  "test_source_dataset": "Open Images V4 validation with Open Images Localized Narratives validation captions"
+}

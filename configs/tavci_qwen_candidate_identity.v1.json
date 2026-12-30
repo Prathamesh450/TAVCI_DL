@@ -1,0 +1,38 @@
+{
+  "schema": "tavci-qwen-candidate-identity-v1",
+  "alias": "tavci-qwen2.5-vl-3b",
+  "build_id": "b12387-a956a852c",
+  "source_revision": "a956a852c9c8bc1fb07206364838ddef299178c0",
+  "endpoint_host": "127.0.0.1",
+  "endpoint_port": 8093,
+  "context_size": 2048,
+  "requested_gpu_layers": 99,
+  "parallel": 1,
+  "identity": {
+    "build_id": "b12387-a956a852c",
+    "executable_sha256": "bceb4929989dea4dc48d0e75f73963370f33820caecd6ebd981624c4e80cfd5e",
+    "model_sha256": "d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12",
+    "projector_sha256": "980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904",
+    "dlls": [
+      {"name":"cublas64_13.dll","sha256":"db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da","must_be_loaded":true},
+      {"name":"cublasLt64_13.dll","sha256":"ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f","must_be_loaded":true},
+      {"name":"cudart64_13.dll","sha256":"16ab35d8150b6105b7e49da264d360db4ece090157ad48d226c1dc7254136008","must_be_loaded":false},
+      {"name":"ggml-base.dll","sha256":"f6667923ca76e9b47b86fcb8e13a9e62ba6e4be6a723a62ba75414f072b43aae","must_be_loaded":true},
+      {"name":"ggml-cpu.dll","sha256":"d55f7b17e0dbe544e40e5e09b552959f795ce96ba7db2fe6cab9a6ac7498e970","must_be_loaded":true},
+      {"name":"ggml-cuda.dll","sha256":"4dfc5c8f7d1ab5e9158ca7c3f2cf5f4166ebd30b6df67b12a048e9634d3df40f","must_be_loaded":true},
+      {"name":"ggml.dll","sha256":"cd0dd5337d218642e57cabd831f2ab3ab7180704a9307069f871de2b600ebba9","must_be_loaded":true},
+      {"name":"llama-common.dll","sha256":"b143210e4720f913f15d6caebac95eb717ca555fb60b6c9e0ddace9a08534785","must_be_loaded":true},
+      {"name":"llama-server-impl.dll","sha256":"0ff38deac28648c1bc0df536705f1ce1ab4c9fd083dbcd376114a5cc40853c9f","must_be_loaded":true},
+      {"name":"llama.dll","sha256":"3ef8b6fe6a31be779b10f5fb78b01e84378e77588232e60eef5ac17d5cdfe196","must_be_loaded":true},
+      {"name":"mtmd.dll","sha256":"6c7a86d7ec0160522533cac984b19cf4ae31ed7cd8b12f9e016ab91b778293d3","must_be_loaded":true}
+    ]
+  },
+  "memory_policy": {
+    "prelaunch_available_ram_gib": 4.0,
+    "runtime_available_ram_gib": 4.0,
+    "windows_ram_reserve_gib": 3.0,
+    "minimum_free_vram_gib": 2.0,
+    "reserve_is_not_subtracted_twice": true
+  },
+  "note": "Identity pin only. This file is not an approval record and does not enable Analyse."
+}

@@ -1,0 +1,3 @@
+# 4-bit / 8-bit quantized loading on NVIDIA GPUs. Official Windows x86-64 wheels exist on PyPI (docs list CUDA 11.8-12.6 for Windows).
+# If `python -c "import bitsandbytes"` fails, run `python -m bitsandbytes` for diagnostics (see docs/INSTALLATION.md).
+bitsandbytes>=0.45

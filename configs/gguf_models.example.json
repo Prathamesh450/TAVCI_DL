@@ -1,0 +1,7 @@
+{
+  "models": {
+    "smolvlm": {"repo":"ggml-org/SmolVLM-Instruct-GGUF","revision":"e75618fdae83145c487f1b4d8115bb02a5b58ecc","model":"SmolVLM-Instruct-Q4_K_M.gguf","projector":"mmproj-SmolVLM-Instruct-Q8_0.gguf","quantization":"Q4_K_M","projector_quantization":"Q8_0","files_downloaded":false,"gguf_headers_validated":false,"local_sha256_recorded":false,"remote_digest_available":false,"trusted_digest_compared":false,"trusted_digest_matched":null,"integrity_verified":false},
+    "qwen2.5-vl-3b": {"repo":"ggml-org/Qwen2.5-VL-3B-Instruct-GGUF","revision":"5037fcf163dd95d1e41d1974465f0898ed108ca2","model":"Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf","projector":"mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf","quantization":"Q4_K_M","projector_quantization":"Q8_0","files_downloaded":false,"gguf_headers_validated":false,"local_sha256_recorded":false,"remote_digest_available":false,"trusted_digest_compared":false,"trusted_digest_matched":null,"integrity_verified":false},
+    "qwen2.5-vl-7b": {"repo":"ggml-org/Qwen2.5-VL-7B-Instruct-GGUF","revision":"508edd0afaa66bb9e9f40587acc2184f02daf1f6","model":"Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf","projector":"mmproj-Qwen2.5-VL-7B-Instruct-Q8_0.gguf","quantization":"Q4_K_M","projector_quantization":"Q8_0","files_downloaded":false,"gguf_headers_validated":false,"local_sha256_recorded":false,"remote_digest_available":false,"trusted_digest_compared":false,"trusted_digest_matched":null,"integrity_verified":false}
+  }
+}

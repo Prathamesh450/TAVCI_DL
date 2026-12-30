@@ -1,0 +1,27 @@
+{
+  "_comment": "Optional local-only Qwen target-inspection configuration. Both generator and verifier point to the same Qwen family; target assessments are model-assisted and are not independent verification. Start the configured loopback llama.cpp server separately only when authorized and after resource preflight.",
+  "mode": "local",
+  "max_calls": 40,
+  "roles": {
+    "local": "gguf-qwen2.5-vl-3b",
+    "verifier": "gguf-qwen2.5-vl-3b",
+    "grounder": "owlv2"
+  },
+  "models": {
+    "gguf-qwen2.5-vl-3b": {
+      "kind": "llama_cpp",
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "family": "qwen2.5-vl",
+      "options": {
+        "profile_key": "qwen2.5-vl-3b",
+        "port": 8091,
+        "attach_existing_server": true,
+        "context_size": 2048,
+        "gpu_layers": 99,
+        "mmproj_offload": true,
+        "parallel": 1
+      },
+      "note": "Local same-family model-assisted target inspection; it cannot be described as independent verification."
+    }
+  }
+}

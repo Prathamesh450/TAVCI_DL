@@ -1,0 +1,38 @@
+{
+  "schema": "tavci-caption-improvement-development-v3",
+  "policy_id": "tavci-evidence-guided-reconstruction-v2",
+  "scope": {
+    "analysis_mode": "standard",
+    "verification_strategy": "self",
+    "research_output": false,
+    "frozen_research_conditions": false
+  },
+  "claim_extraction": {
+    "policy_id": "tavci-structured-caption-claims-v3",
+    "method": "one bounded text-only structured request per caption; exact unique quotes resolve to source spans; invalid or ambiguous output abstains",
+    "max_claims_per_caption": 12,
+    "source_quotes_and_character_spans_required": "exact quote required; offsets resolved deterministically only when exact quote is unique",
+    "entity_identity_required": true,
+    "unresolved_coreference": "abstain",
+    "invalid_or_missing_output": "abstain; do not substitute the legacy shallow parser"
+  },
+  "verification": {
+    "strategy": "self",
+    "image_view": "original",
+    "batching": "one original-image request for prioritized selected claims",
+    "max_claims_per_batch": 8,
+    "independent_evidence": false,
+    "human_ground_truth": false,
+    "uncertain_is_not_contradicted": true,
+    "missing_assessment": "unresolved"
+  },
+  "reconstruction": {
+    "realization": "deterministic evidence-plan templates; no additional model call",
+    "post_validation": "typed-claim, source-plan, and approved-content validation",
+    "max_model_calls_per_image": 20,
+    "max_concurrent_analyses": 1,
+    "max_live_development_images": 2,
+    "no_automatic_retry": true,
+    "fallback": "preserve original and selected raw captions; label abstention"
+  }
+}

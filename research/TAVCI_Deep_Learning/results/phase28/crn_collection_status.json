@@ -1,0 +1,14 @@
+{
+  "schema": "tavci-phase28-crn-collection-status-v1",
+  "created_at_utc": "2026-12-26T21:06:10.481793+00:00",
+  "standard_tavci_collector_implemented": true,
+  "collection_attempted": true,
+  "collected_source_images": 0,
+  "feature_rows": 0,
+  "review_batches_created": 0,
+  "reviewer_count": 0,
+  "human_labels": 0,
+  "crn_training_run": false,
+  "reason": "Configured local Qwen preflight refused model loading because available host RAM was 2.23 GiB versus the existing 4.00 GiB readiness minimum. The project Standard CPU llama-server executable is also absent at the configured project path. No runtime/resource checks were bypassed.",
+  "required_next_step": "Run collect_crn_features.py in the existing Standard environment after its normal model readiness checks pass; then create independent reviewer batches, collect at least two reviews per claim, adjudicate disagreements, and train CRN only on determinate consensus labels."
+}

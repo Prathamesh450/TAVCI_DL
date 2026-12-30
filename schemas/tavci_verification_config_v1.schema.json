@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavci.local/schemas/tavci_verification_config_v1.schema.json",
+  "title": "TAVCI verification configuration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "strategy": {
+      "enum": [
+        "self",
+        "cross_model"
+      ]
+    },
+    "verifier_model_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "prompt_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequential_model_loading": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "enabled",
+    "strategy",
+    "verifier_model_id",
+    "prompt_version",
+    "sequential_model_loading"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "enabled": {
+            "const": true
+          },
+          "strategy": {
+            "const": "self"
+          }
+        },
+        "required": [
+          "enabled",
+          "strategy"
+        ]
+      },
+      "then": {
+        "properties": {
+          "verifier_model_id": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "enabled": {
+            "const": true
+          },
+          "strategy": {
+            "const": "cross_model"
+          }
+        },
+        "required": [
+          "enabled",
+          "strategy"
+        ]
+      },
+      "then": {
+        "properties": {
+          "verifier_model_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "enabled": {
+            "const": false
+          }
+        },
+        "required": [
+          "enabled"
+        ]
+      },
+      "then": {
+        "properties": {
+          "verifier_model_id": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

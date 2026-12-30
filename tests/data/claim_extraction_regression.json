@@ -1,0 +1,10 @@
+[
+  {"category":"illustration_anime","caption":"The image depicts a character with long dark hair and clenched fists.","must_contain":[["object","character","character"],["attribute","hair","long"],["attribute","fist","clenched"]],"must_not_contain":[["object","depict"],["object","long"]]},
+  {"category":"person_photo","caption":"A woman wearing a blue coat walks beside a bicycle.","must_contain":[["attribute","coat","blue"],["action","woman","wear","coat"],["relation","woman","beside","bicycle"]]},
+  {"category":"animal","caption":"A brown dog is running on the grass.","must_contain":[["attribute","dog","brown"],["action","dog","run"]]},
+  {"category":"vehicle","caption":"Two cars are parked on the street.","must_contain":[["count","car","2"],["attribute","car","parked"]]},
+  {"category":"landscape","caption":"A lake lies below a mountain.","must_contain":[["object","lake","lake"],["scene","scene","mountain"]]},
+  {"category":"document_text","caption":"A sign reads \"OPEN\" near the door.","must_contain":[["text","text","OPEN"]],"must_not_contain":[["object","read"]]},
+  {"category":"interacting_objects","caption":"A man is holding a red umbrella while a dog runs beside him.","must_contain":[["action","man","hold","umbrella"],["attribute","umbrella","red"],["action","dog","run"]],"must_not_contain":[["object","him"]]},
+  {"category":"complex_action","caption":"A person is not holding a phone.","must_contain":[["action","person","hold","phone",-1]]}
+]

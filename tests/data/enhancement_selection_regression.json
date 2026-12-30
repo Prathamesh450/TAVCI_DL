@@ -1,0 +1,22 @@
+{
+  "source": "sanitized statistics and captions from the uploaded 2026-11-15 TAVCI run; image and personal files excluded",
+  "selected": "brightness_contrast",
+  "verification_level": "model_free_only",
+  "candidate_statistics": {
+    "original": {"score": -9, "claims": 62, "supported": 1, "unsupported": 5},
+    "brightness_contrast": {"score": -1, "claims": 22, "supported": 1, "unsupported": 1},
+    "gamma": {"score": -3, "claims": 17, "supported": 0, "unsupported": 1},
+    "denoised": {"score": -7, "claims": 26, "supported": 0, "unsupported": 3},
+    "sharpened": {"score": -3, "claims": 14, "supported": 0, "unsupported": 1}
+  },
+  "selected_caption": "The image depicts a group of five animated characters in a playful or confrontational scene. One character with pink hair is being lifted by another character in a green hoodie, while another character in a blue shirt is holding the pink-haired character's hand. The character in the green hoodie is speaking, saying, \"Then is it you?\" The character in the blue shirt is responding, saying, \"Nope! It's not me!\" The background is plain white, and the characters are in a light-hearted, cartoonish style.",
+  "original_caption": "The image is a comic strip featuring four characters. One character, a boy with short hair, is standing and looking surprised. Another character, a girl with long red hair, is running towards him, seemingly in distress. A third character, a boy with blue hair, is running towards the girl, also appearing to be in distress. The fourth character, a girl with short hair, is standing and laughing. The boy with short hair is speaking, saying, \"Then is it you?\" The girl with long red hair is speaking, saying, \"Nope! It's not me!\" The comic strip is in a manga style.",
+  "malformed_claim_examples": [
+    "the strip is featur",
+    "the person is look",
+    "there is a characters",
+    "there is a surprised",
+    "there is a lifted",
+    "the rais is above the head"
+  ]
+}

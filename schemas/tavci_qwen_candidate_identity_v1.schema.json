@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavci.local/schemas/tavci_qwen_candidate_identity_v1.schema.json",
+  "title": "TAVCI pinned Qwen3B application candidate identity v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "alias", "build_id", "source_revision", "endpoint_host", "endpoint_port", "context_size", "requested_gpu_layers", "parallel", "identity", "memory_policy", "note"],
+  "properties": {
+    "schema": {"const": "tavci-qwen-candidate-identity-v1"},
+    "alias": {"const": "tavci-qwen2.5-vl-3b"},
+    "build_id": {"type": "string", "minLength": 1},
+    "source_revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "endpoint_host": {"const": "127.0.0.1"},
+    "endpoint_port": {"type": "integer", "minimum": 1024, "maximum": 65535, "not": {"enum": [8091, 8092]}},
+    "context_size": {"const": 2048},
+    "requested_gpu_layers": {"const": 99},
+    "parallel": {"const": 1},
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["build_id", "executable_sha256", "model_sha256", "projector_sha256", "dlls"],
+      "properties": {
+        "build_id": {"type": "string", "minLength": 1},
+        "executable_sha256": {"$ref": "#/$defs/sha256"},
+        "model_sha256": {"$ref": "#/$defs/sha256"},
+        "projector_sha256": {"$ref": "#/$defs/sha256"},
+        "dlls": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false,
+          "required": ["name", "sha256", "must_be_loaded"], "properties": {
+            "name": {"type": "string", "minLength": 1}, "sha256": {"$ref": "#/$defs/sha256"},
+            "must_be_loaded": {"type": "boolean"}}}}
+      }
+    },
+    "memory_policy": {"type": "object", "additionalProperties": false,
+      "required": ["prelaunch_available_ram_gib", "runtime_available_ram_gib", "windows_ram_reserve_gib", "minimum_free_vram_gib", "reserve_is_not_subtracted_twice"],
+      "properties": {"prelaunch_available_ram_gib": {"const": 4.0}, "runtime_available_ram_gib": {"const": 4.0},
+        "windows_ram_reserve_gib": {"const": 3.0}, "minimum_free_vram_gib": {"const": 2.0},
+        "reserve_is_not_subtracted_twice": {"const": true}}},
+    "note": {"type": "string", "minLength": 1}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

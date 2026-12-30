@@ -1,0 +1,11 @@
+{
+  "cross_dataset_exact_sha256_matches": [],
+  "cross_dataset_near_duplicate_candidates_dhash_le_threshold": [],
+  "dhash_distance_threshold": 3,
+  "interpretation": "Exact SHA-256 matches are byte-identical; perceptual-hash matches are candidates for manual verification, not confirmed identity.",
+  "local_non_repope_image_files_scanned": 3537,
+  "repope_images": 500,
+  "schema": "tavci-phase31-local-image-overlap-v1",
+  "scope": "Local TAVCI data files only. External M-HalDetect, FaithScore and HalDec-Bench images were unavailable, so cross-benchmark overlap against them is unresolved.",
+  "within_repope_exact_duplicate_groups": []
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavci.local/schemas/tavci_qwen_application_runtime_bridge_v1.schema.json",
+  "title": "TAVCI application-owned Qwen runtime evidence bridge v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "synthetic", "capture_status", "source_receipt_classification", "source_receipt_accepted", "source_receipt_sha256", "source_diagnostic", "identity", "process", "endpoint", "cuda", "model_layer_placement", "projector", "resources", "verification_strategy"],
+  "properties": {
+    "schema": {"const":"tavci-qwen-application-runtime-v1"},
+    "synthetic": {"const":false},
+    "capture_status": {"enum":["accepted","rejected"]},
+    "source_receipt_classification": {"const":"DIAGNOSTIC_RUNTIME_EVIDENCE_ACCEPTED"},
+    "source_receipt_accepted": {"type":"boolean"},
+    "source_receipt_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+    "source_diagnostic": {"type":"object","additionalProperties":false,"required":["evidence_path","evidence_sha256","receipt_path","receipt_sha256","launch_id"],"properties":{"evidence_path":{"type":"string","minLength":1},"evidence_sha256":{"$ref":"#/$defs/sha256"},"receipt_path":{"type":"string","minLength":1},"receipt_sha256":{"$ref":"#/$defs/sha256"},"launch_id":{"type":"string","minLength":1}}},
+    "identity": {"type":"object","additionalProperties":false,"required":["build_id","executable_sha256","model_sha256","projector_sha256","dlls","pid","process_create_time_epoch"],"properties":{"build_id":{"type":"string","minLength":1},"executable_sha256":{"$ref":"#/$defs/sha256"},"model_sha256":{"$ref":"#/$defs/sha256"},"projector_sha256":{"$ref":"#/$defs/sha256"},"dlls":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["name","sha256","loaded"],"properties":{"name":{"type":"string","minLength":1},"sha256":{"$ref":"#/$defs/sha256"},"loaded":{"type":"boolean"}}}},"pid":{"type":"integer","minimum":1},"process_create_time_epoch":{"type":"number","exclusiveMinimum":0}}},
+    "process": {"type":"object","additionalProperties":false,"required":["running","owned_by_application"],"properties":{"running":{"const":true},"owned_by_application":{"const":true}}},
+    "endpoint": {"type":"object","additionalProperties":false,"required":["host","port","health_ok","served_alias"],"properties":{"host":{"const":"127.0.0.1"},"port":{"type":"integer","minimum":1024,"maximum":65535,"not":{"enum":[8091,8092]}},"health_ok":{"const":true},"served_alias":{"const":"tavci-qwen2.5-vl-3b"}}},
+    "cuda": {"type":"object","additionalProperties":false,"required":["initialized","device_count"],"properties":{"initialized":{"const":true},"device_count":{"type":"integer","minimum":1}}},
+    "model_layer_placement": {"type":"object","additionalProperties":false,"required":["requested_gpu_layers","actual_gpu_layers","total_model_layers"],"properties":{"requested_gpu_layers":{"const":99},"actual_gpu_layers":{"type":"integer","minimum":1},"total_model_layers":{"type":"integer","minimum":1}}},
+    "projector": {"type":"object","additionalProperties":false,"required":["loaded","device","graph_assignment","graph_execution","synchronized","operation_count","assignment_digest","execution_digest"],"properties":{"loaded":{"const":true},"device":{"const":"CUDA0"},"graph_assignment":{"const":"assigned"},"graph_execution":{"const":"success"},"synchronized":{"const":true},"operation_count":{"type":"integer","minimum":1},"assignment_digest":{"$ref":"#/$defs/sha256"},"execution_digest":{"$ref":"#/$defs/sha256"}}},
+    "resources": {"type":"object","additionalProperties":false,"required":["host_ram_available_gib","gpu_vram_free_gib","windows_ram_reserve_gib"],"properties":{"host_ram_available_gib":{"type":"number","minimum":4},"gpu_vram_free_gib":{"type":"number","minimum":2},"windows_ram_reserve_gib":{"const":3}}},
+    "verification_strategy": {"enum":["self","cross_model"]}
+  },
+  "$defs":{"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}
+}

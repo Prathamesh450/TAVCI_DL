@@ -1,0 +1,61 @@
+{
+  "schema": "tavci-caption-improvement-development-v6",
+  "policy_id": "tavci-evidence-guided-reconstruction-v2",
+  "scope": {
+    "analysis_mode": "standard",
+    "verification_strategy": "self",
+    "research_output": false,
+    "frozen_research_conditions": false,
+    "development_only": true
+  },
+  "claim_extraction": {
+    "policy_id": "tavci-structured-caption-claims-v3",
+    "method": "one bounded text-only structured request per caption; exact unique quotes resolve to source spans; invalid or ambiguous output abstains",
+    "max_claims_per_caption": 12,
+    "source_quotes_and_character_spans_required": "exact quote required; offsets resolved deterministically only when exact quote is unique",
+    "entity_identity_required": true,
+    "unresolved_coreference": "abstain",
+    "invalid_or_missing_output": "abstain; do not substitute the legacy shallow parser"
+  },
+  "verification": {
+    "strategy": "self",
+    "image_view": "original",
+    "batching": "one original-image request over neutral questions; claim text and asserted values are withheld from the verifier",
+    "max_claims_per_batch": 8,
+    "independent_evidence": false,
+    "human_ground_truth": false,
+    "uncertain_is_not_contradicted": true,
+    "missing_assessment": "unresolved",
+    "prompt_version": "development-neutral-observation-first-v1",
+    "visible_evidence_contract": "The local Qwen returns a visible observation to a neutral probe. A deterministic local comparator maps observation to the stored claim. The response is same-family model evidence, independent=false, never human ground truth; uncertain or malformed output stays unresolved.",
+    "assessment_method": "tavci-neutral-probe-comparison-v1",
+    "negative_evidence_policy": "A different explicit observed color, count, or relation may contradict a claim; omitted object labels or unclear responses never establish absence."
+  },
+  "reconstruction": {
+    "realization": "deterministic evidence-plan templates; no additional model call",
+    "post_validation": "typed-claim, source-plan, and approved-content validation",
+    "max_model_calls_per_image": 20,
+    "max_concurrent_analyses": 1,
+    "max_live_development_images": 2,
+    "no_automatic_retry": true,
+    "fallback": "preserve original and selected raw captions; label abstention"
+  },
+  "execution_profiles": {
+    "qwen_only_lightweight": {
+      "skip_auxiliary_models": true,
+      "skip_model_task_routing": true,
+      "skip_regions_and_tiles": true,
+      "skip_specialists": true,
+      "preserve_dip_candidates": true,
+      "preserve_structured_extraction": true,
+      "preserve_original_image_self_assessment": true,
+      "evidence_independence": false
+    },
+    "full_evidence_enabled": {
+      "skip_auxiliary_models": false,
+      "selection": "retain configured effort-mode optional stages",
+      "evidence_independence": false
+    }
+  },
+  "version": "6.0"
+}

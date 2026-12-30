@@ -1,0 +1,48 @@
+{
+  "caption_model_id": "HuggingFaceTB/SmolVLM-Instruct",
+  "caption_model_metadata": {
+    "deterministic_decode": true,
+    "model_revision": "bb436dc36521da6d8cf80a8fdeb12e6b2e323f81",
+    "prompt_sha256": "1dd1cc1c7f7da916753e6f822074ed813d6a13e02c86d0c8c3c9c5a65c9615bc"
+  },
+  "caption_rows": 1147,
+  "features_added": [
+    "caption_object_mention_original",
+    "caption_object_mention_fraction",
+    "caption_object_mention_transformed_fraction",
+    "caption_object_mention_transformed_std",
+    "caption_object_mention_any_transformed",
+    "caption_object_mention_all_transformed",
+    "caption_presence_change_fraction",
+    "caption_transformation_only_appearance",
+    "caption_disappearance",
+    "caption_cross_view_instability",
+    "caption_transform_missing"
+  ],
+  "label_leakage": false,
+  "limitations": [
+    "The benchmark targets yes/no object existence, not caption-level or broad atomic-claim correctness.",
+    "Caption omission is not evidence that an object is absent; mention features are prioritization signals only.",
+    "Object mention uses exact lemmatized phrase matching with a claim-matcher fallback; synonym misses remain possible."
+  ],
+  "mention_counts_by_view": {
+    "brightness_contrast": 303,
+    "denoised": 329,
+    "gamma": 296,
+    "original": 294,
+    "sharpened": 303
+  },
+  "output": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\data\\repope_caption_features.jsonl",
+  "output_sha256": "6bc404e95b16bf364c38586eef6ec10e9f02f5104fd4befbfd70ce34a717ffa6",
+  "schema": "tavci-phase31-caption-stability-report-v1",
+  "source_captions": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\features\\repope_caption_cache\\captions.jsonl",
+  "source_manifest": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\data\\frozen_repope_caption_subset.jsonl",
+  "source_manifest_rows": 2201,
+  "views": [
+    "original",
+    "denoised",
+    "sharpened",
+    "brightness_contrast",
+    "gamma"
+  ]
+}

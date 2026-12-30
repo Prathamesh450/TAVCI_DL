@@ -1,0 +1,5 @@
+-r ../requirements.txt
+-r ui.txt
+-r eval.txt
+pytest>=8.0
+# krippendorff        # optional: cross-check src/human_eval.py alpha during development

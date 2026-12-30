@@ -1,0 +1,36 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and machine-specific settings
+.env
+.env.*
+!.env.example
+configs/models.json
+
+# Downloaded third-party model weights and local runtime assets
+*.gguf
+*.safetensors
+*.onnx
+models/**
+!models/README.md
+
+# Generated application output at repository root only
+/results/
+dist/
+build/
+*.zip
+
+# Per-example research data stay local; curated aggregate research outputs are tracked
+research/**/data/**
+research/**/features*.jsonl
+
+# Notebook execution state
+.ipynb_checkpoints/

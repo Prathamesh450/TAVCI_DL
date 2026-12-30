@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to configs/models.json and set EAIC_MODELS_CONFIG=configs/models.json. This example uses local models only; no API keys or hosted providers are configured.",
+  "mode": "local",
+  "max_calls": 40,
+  "roles": {
+    "local": "gguf-qwen2.5-vl-3b",
+    "verifier": "smolvlm",
+    "grounder": "owlv2"
+  }
+}

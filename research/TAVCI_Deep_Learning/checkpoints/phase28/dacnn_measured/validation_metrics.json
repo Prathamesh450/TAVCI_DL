@@ -1,0 +1,103 @@
+{
+  "best_epoch": 5,
+  "best_validation_loss": 1.1282787776910341,
+  "degradation_classification": {
+    "accuracy": 0.6153846153846154,
+    "confusion_matrix": [
+      [
+        0,
+        1,
+        2,
+        4,
+        1
+      ],
+      [
+        0,
+        5,
+        1,
+        5,
+        2
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        3,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        19
+      ]
+    ],
+    "n": 65,
+    "per_class": {
+      "0": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 8
+      },
+      "1": {
+        "f1": 0.4545454545454546,
+        "precision": 0.5555555555555556,
+        "recall": 0.38461538461538464,
+        "support": 13
+      },
+      "2": {
+        "f1": 0.6666666666666666,
+        "precision": 0.5625,
+        "recall": 0.8181818181818182,
+        "support": 11
+      },
+      "3": {
+        "f1": 0.4827586206896552,
+        "precision": 0.4375,
+        "recall": 0.5384615384615384,
+        "support": 13
+      },
+      "4": {
+        "f1": 0.8636363636363635,
+        "precision": 0.7916666666666666,
+        "recall": 0.95,
+        "support": 20
+      }
+    }
+  },
+  "device": "cuda",
+  "elapsed_seconds": 85.051,
+  "eligibility_reasons": [],
+  "enhancement_benefit": {
+    "complete_four_operator_rows": 65,
+    "recommendation": {
+      "benefit_threshold": 0.0,
+      "mean_benefit_mae": 0.04842085264155265,
+      "n": 65,
+      "predicted_no_enhancement_rate": 0.0,
+      "target_no_enhancement_rate": 0.15384615384615385,
+      "top1_recommendation_accuracy_including_none": 0.15384615384615385
+    },
+    "regression": {
+      "mae": 0.04842085264155265,
+      "mse": 0.004704813129334556,
+      "n": 260
+    }
+  },
+  "epochs_completed": 8,
+  "research_eligible": true,
+  "severity": {
+    "mae": 0.22727119739239032,
+    "mse": 0.06852405456197676,
+    "n": 65
+  }
+}

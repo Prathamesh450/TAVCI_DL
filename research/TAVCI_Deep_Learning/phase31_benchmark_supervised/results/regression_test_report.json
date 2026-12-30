@@ -1,0 +1,13 @@
+{
+  "schema": "tavci-phase31-software-test-report-v1",
+  "command": "python -m pytest -q",
+  "pytest_version": "9.2.0",
+  "python_version": "3.11",
+  "interpreter_scope": "installed Python 3.11 outside the project .venv because pytest is not installed in .venv",
+  "passed": 1164,
+  "skipped": 6,
+  "failed": 0,
+  "duration_seconds": 295.38,
+  "scope": "full project application regression suite, including Phase 30 integration tests",
+  "scientific_evaluation": false
+}

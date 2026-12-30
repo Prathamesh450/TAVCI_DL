@@ -1,0 +1,19 @@
+{
+  "schema": "tavci-local-standard-analyse-resource-policy-v1",
+  "policy_id": "local-standard-qwen3b-analyse-ram3-v1",
+  "scope": {
+    "analysis_mode": "standard",
+    "registry_key": "gguf-qwen2.5-vl-3b",
+    "model_alias": "tavci-qwen2.5-vl-3b",
+    "loopback_host": "127.0.0.1",
+    "port": 8091
+  },
+  "minimum_available_ram_gib": 3.0,
+  "minimum_free_vram_gib": 2.0,
+  "windows_ram_reserve_gib": 3.0,
+  "maximum_inflight_requests": 1,
+  "maximum_resource_telemetry_age_seconds": 30.0,
+  "measure_before_and_after_request": true,
+  "available_ram_includes_reclaimable_memory": true,
+  "reserve_is_not_subtracted_twice": true
+}

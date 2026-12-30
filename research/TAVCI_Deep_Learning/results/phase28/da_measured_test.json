@@ -1,0 +1,100 @@
+{
+  "checkpoint_benefit_label_count_train": 1260,
+  "checkpoint_research_eligible": true,
+  "degradation_classification": {
+    "accuracy": 0.5571428571428572,
+    "confusion_matrix": [
+      [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        4,
+        4,
+        5
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        4,
+        10,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        10
+      ]
+    ],
+    "n": 70,
+    "per_class": {
+      "0": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 3
+      },
+      "1": {
+        "f1": 0.31999999999999995,
+        "precision": 0.5,
+        "recall": 0.23529411764705882,
+        "support": 17
+      },
+      "2": {
+        "f1": 0.6976744186046512,
+        "precision": 0.6,
+        "recall": 0.8333333333333334,
+        "support": 18
+      },
+      "3": {
+        "f1": 0.5555555555555556,
+        "precision": 0.625,
+        "recall": 0.5,
+        "support": 20
+      },
+      "4": {
+        "f1": 0.6060606060606061,
+        "precision": 0.47619047619047616,
+        "recall": 0.8333333333333334,
+        "support": 12
+      }
+    }
+  },
+  "enhancement_benefit": {
+    "complete_four_operator_rows": 70,
+    "recommendation": {
+      "benefit_threshold": 0.0,
+      "mean_benefit_mae": 0.04593012531373201,
+      "n": 70,
+      "predicted_no_enhancement_rate": 0.0,
+      "target_no_enhancement_rate": 0.07142857142857142,
+      "top1_recommendation_accuracy_including_none": 0.15714285714285714
+    },
+    "regression": {
+      "mae": 0.04593012531373201,
+      "mse": 0.0042823470279970645,
+      "n": 280
+    }
+  },
+  "evaluation_split": "test",
+  "severity": {
+    "mae": 0.19116182284695762,
+    "mse": 0.049031448890332986,
+    "n": 70
+  },
+  "test_source_dataset": "Open Images V4 validation with Open Images Localized Narratives validation captions"
+}

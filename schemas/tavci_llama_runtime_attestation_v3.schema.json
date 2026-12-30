@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavci.local/schemas/tavci_llama_runtime_attestation_v3.schema.json",
+  "title": "TAVCI llama.cpp Runtime Identity Sidecar v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "launch_id", "started_at_utc", "server_pid", "process_create_time_epoch",
+    "executable_path", "executable_sha256", "server_build_id", "host", "port", "alias",
+    "model_path", "model_sha256", "model_size_bytes", "projector_path", "projector_sha256",
+    "projector_size_bytes", "context_size", "gpu_layers_requested", "mmproj_offload_requested",
+    "parallel", "effective_command_line", "diagnostic_logging", "stdout_log", "stderr_log",
+    "stdout_capture_log", "stderr_capture_log", "startup_log_snapshots", "binary_component_inventory",
+    "resources", "placement_attestation"
+  ],
+  "properties": {
+    "schema_version": {"const": 3},
+    "launch_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "started_at_utc": {"type": "string", "format": "date-time"},
+    "server_pid": {"type": "integer", "minimum": 1},
+    "process_create_time_epoch": {"type": "number", "exclusiveMinimum": 0},
+    "executable_path": {"type": "string", "minLength": 1},
+    "executable_sha256": {"$ref": "#/$defs/sha256"},
+    "server_build_id": {"type": ["string", "null"]},
+    "host": {"const": "127.0.0.1"},
+    "port": {"const": 8091},
+    "alias": {"const": "tavci-qwen2.5-vl-3b"},
+    "model_path": {"type": "string", "minLength": 1},
+    "model_sha256": {"$ref": "#/$defs/sha256"},
+    "model_size_bytes": {"type": "integer", "minimum": 1},
+    "projector_path": {"type": "string", "minLength": 1},
+    "projector_sha256": {"$ref": "#/$defs/sha256"},
+    "projector_size_bytes": {"type": "integer", "minimum": 1},
+    "context_size": {"const": 2048},
+    "gpu_layers_requested": {"const": 99},
+    "mmproj_offload_requested": {"const": true},
+    "parallel": {"const": 1},
+    "effective_command_line": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "diagnostic_logging": {
+      "type": "object", "additionalProperties": false,
+      "required": ["enabled", "verbosity", "arguments"],
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "verbosity": {"type": ["integer", "null"], "enum": [5, null]},
+        "arguments": {"type": "array", "items": {"type": "string"}, "enum": [[], ["-lv", "5"]]}
+      }
+    },
+    "stdout_log": {"type": "string", "minLength": 1},
+    "stderr_log": {"type": "string", "minLength": 1},
+    "stdout_capture_log": {"type": "string", "minLength": 1},
+    "stderr_capture_log": {"type": "string", "minLength": 1},
+    "startup_log_snapshots": {
+      "type": "object", "additionalProperties": false,
+      "required": ["stdout", "stderr"],
+      "properties": {"stdout": {"$ref": "#/$defs/fileRecord"}, "stderr": {"$ref": "#/$defs/fileRecord"}}
+    },
+    "binary_component_inventory": {
+      "type": "object", "additionalProperties": false,
+      "required": ["module_map_status", "modules"],
+      "properties": {
+        "module_map_status": {"type": "string"},
+        "modules": {"type": "array", "items": {"$ref": "#/$defs/moduleRecord"}}
+      }
+    },
+    "resources": {"type": "object", "required": ["pre_launch", "post_model_load", "required_floors"], "additionalProperties": true},
+    "placement_attestation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["cuda_initialization", "model_layer_placement", "projector_placement"],
+      "properties": {
+        "cuda_initialization": {"enum": ["not_attested_by_launcher"]},
+        "model_layer_placement": {"enum": ["not_attested_by_launcher"]},
+        "projector_placement": {"enum": ["not_attested_by_launcher"]}
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "fileRecord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "name", "size_bytes", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1}, "name": {"type": "string", "minLength": 1},
+        "size_bytes": {"type": "integer", "minimum": 0}, "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "moduleRecord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["name", "loaded", "path", "size_bytes", "sha256"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1}, "loaded": {"type": "boolean"},
+        "path": {"type": ["string", "null"]}, "size_bytes": {"type": ["integer", "null"], "minimum": 0},
+        "sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"}
+      }
+    }
+  }
+}

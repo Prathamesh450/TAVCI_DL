@@ -1,0 +1,134 @@
+{
+  "checkpoint_benefit_label_count_train": 2496,
+  "checkpoint_research_eligible": true,
+  "degradation_classification": {
+    "accuracy": 0.5241379310344828,
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        11,
+        0
+      ],
+      [
+        7,
+        9,
+        0,
+        21,
+        2
+      ],
+      [
+        0,
+        0,
+        17,
+        20,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        30,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        19
+      ]
+    ],
+    "n": 145,
+    "per_class": {
+      "0": {
+        "f1": 0.09523809523809525,
+        "precision": 0.1111111111111111,
+        "recall": 0.08333333333333333,
+        "support": 12
+      },
+      "1": {
+        "f1": 0.375,
+        "precision": 1.0,
+        "recall": 0.23076923076923078,
+        "support": 39
+      },
+      "2": {
+        "f1": 0.6181818181818182,
+        "precision": 1.0,
+        "recall": 0.4473684210526316,
+        "support": 38
+      },
+      "3": {
+        "f1": 0.5042016806722689,
+        "precision": 0.3448275862068966,
+        "recall": 0.9375,
+        "support": 32
+      },
+      "4": {
+        "f1": 0.8085106382978724,
+        "precision": 0.8260869565217391,
+        "recall": 0.7916666666666666,
+        "support": 24
+      }
+    }
+  },
+  "enhancement_benefit": {
+    "complete_four_operator_rows": 145,
+    "recommendation": {
+      "benefit_threshold": 0.0,
+      "mean_benefit_mae": 0.0983310457164219,
+      "n": 145,
+      "predicted_no_enhancement_rate": 0.04827586206896552,
+      "single_operator_utility": {
+        "mean_oracle_benefit": 0.04849129073996225,
+        "mean_realized_selected_benefit": 0.006316481414652461,
+        "mean_regret_to_oracle": 0.042174809325309794,
+        "n": 145,
+        "no_enhancement_rate": 0.04827586206896552,
+        "operator_selection_counts": {
+          "0": 38,
+          "1": 21,
+          "2": 64,
+          "3": 15,
+          "none": 7
+        },
+        "selected_operator_or_none_accuracy": 0.19310344827586207,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.46206896551724136
+      },
+      "target_no_enhancement_rate": 0.10344827586206896,
+      "top1_recommendation_accuracy_including_none": 0.19310344827586207,
+      "utility_at_supplied_threshold": {
+        "mean_oracle_benefit": 0.04849129073996225,
+        "mean_realized_selected_benefit": 0.002811693860185814,
+        "mean_regret_to_oracle": 0.04567959687977644,
+        "n": 145,
+        "no_enhancement_rate": 0.4482758620689655,
+        "operator_selection_counts": {
+          "0": 26,
+          "1": 11,
+          "2": 36,
+          "3": 7,
+          "none": 65
+        },
+        "selected_operator_or_none_accuracy": 0.1724137931034483,
+        "threshold": 0.09884240478277206,
+        "unhelpful_selection_rate": 0.2896551724137931
+      }
+    },
+    "regression": {
+      "mae": 0.0983310457164219,
+      "mse": 0.015601044323292642,
+      "n": 580
+    }
+  },
+  "evaluation_split": "test",
+  "severity": {
+    "mae": 0.23740820869289594,
+    "mse": 0.0855016361461321,
+    "n": 145
+  },
+  "test_source_dataset": "Open Images V4 validation with Open Images Localized Narratives validation captions"
+}

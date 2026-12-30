@@ -1,0 +1,152 @@
+{
+  "schema": "tavci-phase29-openimages-orientation-audit-v1",
+  "source_manifest": "research/TAVCI_Deep_Learning/data/phase28_openimages/dataset_manifest.jsonl (not included in this submission)",
+  "detector_model": "google/owlv2-base-patch16-ensemble",
+  "detector_revision": null,
+  "rotation_convention": "PIL positive angle is counterclockwise; official Open Images Rotation value applied",
+  "annotation_scope": "positive Open Images box classes only; detector F1 is an alignment diagnostic, not conclusive pixel provenance",
+  "rows": [
+    {
+      "source_image_id": "2834df29044b96a1",
+      "image_sha256": "d68e0d25441f3a97b27d05ae6d1973193e50f04e5d117a33ee4c7b8931297c6e",
+      "official_rotation_degrees_counterclockwise": 90.0,
+      "stored_size": [
+        1024,
+        768
+      ],
+      "rotated_size": [
+        768,
+        1024
+      ],
+      "stored_orientation_object_f1": 0.4444444444444444,
+      "official_rotation_applied_object_f1": 0.4,
+      "stored_object_counts": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 2,
+        "iou_threshold": 0.5,
+        "detector_threshold": 0.1,
+        "positive_classes": 4,
+        "class_names": [
+          "Human hair",
+          "Human head",
+          "Sculpture",
+          "Human face"
+        ]
+      },
+      "rotated_object_counts": {
+        "tp": 2,
+        "fp": 4,
+        "fn": 2,
+        "iou_threshold": 0.5,
+        "detector_threshold": 0.1,
+        "positive_classes": 4,
+        "class_names": [
+          "Human hair",
+          "Human head",
+          "Sculpture",
+          "Human face"
+        ]
+      },
+      "detector_threshold": 0.1
+    },
+    {
+      "source_image_id": "2b5e4a5ff158a3c0",
+      "image_sha256": "f4cd223832cd84068f8baff0530e98d96aec11d1ac236fb96d06e13ddb67c789",
+      "official_rotation_degrees_counterclockwise": 270.0,
+      "stored_size": [
+        1024,
+        765
+      ],
+      "rotated_size": [
+        765,
+        1024
+      ],
+      "stored_orientation_object_f1": 0.25,
+      "official_rotation_applied_object_f1": 0.0,
+      "stored_object_counts": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 10,
+        "iou_threshold": 0.5,
+        "detector_threshold": 0.1,
+        "positive_classes": 10,
+        "class_names": [
+          "Human mouth",
+          "Human body",
+          "Human hair",
+          "Human head",
+          "Man",
+          "Clothing",
+          "Human face",
+          "Human arm",
+          "Human nose",
+          "Human hand"
+        ]
+      },
+      "rotated_object_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 12,
+        "iou_threshold": 0.5,
+        "detector_threshold": 0.1,
+        "positive_classes": 10,
+        "class_names": [
+          "Human mouth",
+          "Human body",
+          "Human hair",
+          "Human head",
+          "Man",
+          "Clothing",
+          "Human face",
+          "Human arm",
+          "Human nose",
+          "Human hand"
+        ]
+      },
+      "detector_threshold": 0.1
+    },
+    {
+      "source_image_id": "50a04340ed939dd7",
+      "image_sha256": "304bf1e5e1f377e407c6f3c111be28356224f22a447273b84f1a3bf777f15f03",
+      "official_rotation_degrees_counterclockwise": 270.0,
+      "stored_size": [
+        1024,
+        768
+      ],
+      "rotated_size": [
+        768,
+        1024
+      ],
+      "stored_orientation_object_f1": 0.4175824175824176,
+      "official_rotation_applied_object_f1": 0.04081632653061224,
+      "stored_object_counts": {
+        "tp": 19,
+        "fp": 53,
+        "fn": 0,
+        "iou_threshold": 0.5,
+        "detector_threshold": 0.1,
+        "positive_classes": 3,
+        "class_names": [
+          "Cheese",
+          "Tomato",
+          "Salad"
+        ]
+      },
+      "rotated_object_counts": {
+        "tp": 2,
+        "fp": 77,
+        "fn": 17,
+        "iou_threshold": 0.5,
+        "detector_threshold": 0.1,
+        "positive_classes": 3,
+        "class_names": [
+          "Cheese",
+          "Tomato",
+          "Salad"
+        ]
+      },
+      "detector_threshold": 0.1
+    }
+  ]
+}

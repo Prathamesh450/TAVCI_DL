@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.6521739130434783,
+  "best_epoch": 20,
+  "best_validation_loss": 3.041947841644287,
+  "brier_score": 0.23994942604854372,
+  "calibration_bins": 10,
+  "confusion_matrix": {
+    "fn": 0,
+    "fp": 8,
+    "tn": 14,
+    "tp": 1
+  },
+  "device": "cuda",
+  "elapsed_seconds": 0.283,
+  "eligibility_reasons": [
+    "claim labels are not independently reviewed human or auditable ground-truth labels"
+  ],
+  "epochs_completed": 8,
+  "expected_calibration_error": 0.4486681815771476,
+  "f1_incorrect": 0.19999999999999998,
+  "n": 23,
+  "positive_class_weight": 94.0,
+  "pr_auc_average_precision": 0.5,
+  "precision_incorrect": 0.1111111111111111,
+  "recall_incorrect": 1.0,
+  "research_eligible": false,
+  "roc_auc": 0.9545454545454546,
+  "threshold": 0.5
+}

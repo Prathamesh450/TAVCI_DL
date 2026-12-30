@@ -1,0 +1,451 @@
+{
+  "schema": "tavci-phase31-review-package-v1",
+  "prepared": "2026-12-28",
+  "archive": "TAVCI_PHASE31_BENCHMARK_SUPERVISED_REVIEW.zip",
+  "included_file_count_excluding_manifest": 87,
+  "included_files": [
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/CAPTION_RECONSTRUCTION_EVALUATION.md",
+      "size_bytes": 2383,
+      "sha256": "d877af209faba058925e309c03de5a57365c615d93aea78f1224afd51f0b7941"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/DATASET_PROVENANCE_AND_LICENSING.md",
+      "size_bytes": 8671,
+      "sha256": "9cd6c6b529ae013f05e66a9ecafdfc75b318705b5b282894d0c94fd897604a58"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/PHASE30_AUDIT.md",
+      "size_bytes": 2700,
+      "sha256": "55cbbb15e675911413063b2ec3fa0f6a0f1ae8412876d67942d1fc97ef20c528"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/PHASE31_RESEARCH_REPORT.md",
+      "size_bytes": 21675,
+      "sha256": "e4a73305619d4b1831b826801b1381f84a3e756b26b6407bf279aee745f3f6d3"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/README.md",
+      "size_bytes": 6091,
+      "sha256": "332304dd60f9bda759d17a671d810e40d642393f7ca7324e7d63811a8bf7e6d3"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/TAVCI_Phase31_Benchmark_Supervised_Research_Report.docx",
+      "size_bytes": 262896,
+      "sha256": "9e4e98334c2bab52a4f05f644d6c31e6b1302a5371ef5c9b21da174d049b3284"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/TAVCI_Phase31_Benchmark_Supervised_Research_Report.pdf",
+      "size_bytes": 563951,
+      "sha256": "81dfebaa6fbe5e6104dea92495fe9483e8bd1144aec0e9295132f9f728211509"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/THIRD_PARTY_NOTICES.md",
+      "size_bytes": 1936,
+      "sha256": "ff53762236110a8eccc9c2f57801f00f2bbc25a80f1f6a86a279c3164514ea41"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/frozen_mhal_embedded_manifest.jsonl",
+      "size_bytes": 10589187,
+      "sha256": "37e0e5cad93b807598d95797e26e18eb5c41893737e615bd8a477fbe4d136033"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/frozen_mhal_segment_manifest.jsonl",
+      "size_bytes": 12097733,
+      "sha256": "7961ac205d69cc8234ce96ba11958a0c4f8010e5377a7011ae82a2bf05fa2908"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/frozen_repope_caption_subset.jsonl",
+      "size_bytes": 3445440,
+      "sha256": "6d8ebffd856b5d3a55939ecc2d3bdba1de1ffbd20911808833cdb3f05f7ff7d4"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/frozen_repope_manifest.jsonl",
+      "size_bytes": 7478909,
+      "sha256": "a97db2bdbb00e62738e47d02dc01235b5190a963b5aa4cca5906b8e37010dc13"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/mhal_embedded_image_manifest.jsonl",
+      "size_bytes": 116734,
+      "sha256": "0a4dd9fb38c25b0a5bb30f6116ae6a25cf4192a11bbf71f95e9db6e868fb755f"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/mhal_image_manifest.jsonl",
+      "size_bytes": 88810,
+      "sha256": "ad70aac317c63ea5c6de794b042b1cbc579c8e5bca8202d8e3c3ed6460efa0f4"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/repope_caption_features.jsonl",
+      "size_bytes": 5747814,
+      "sha256": "6bc404e95b16bf364c38586eef6ec10e9f02f5104fd4befbfd70ce34a717ffa6"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/repope_image_manifest.jsonl",
+      "size_bytes": 123500,
+      "sha256": "45490741523d016b39558eeb5cf7564306fac670f29c49a0955ffc03d05c5eff"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/features/mhal_embedded/feature_report.json",
+      "size_bytes": 2407,
+      "sha256": "3effd25a9f735fd7096bf0492aae475f31a7a102a8b196329a928d17ec182da2"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/features/mhal_embedded/mhal_segment_features.jsonl",
+      "size_bytes": 20594626,
+      "sha256": "870513c0c77b6a0a4de02850c56b5d75e6a10f1730b82a4f8fafd2fabf271c82"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/caption_feature_report.json",
+      "size_bytes": 2028,
+      "sha256": "21b6599f0d86a443b965080436520867665b46b5789edefd4447ca91f7130c9a"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/checkpoint_inventory.csv",
+      "size_bytes": 4598,
+      "sha256": "258bcdaf8161303acff167428c37c4a0dd79a50c644a88c960c1295fa2a9bd16"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/checkpoint_inventory.json",
+      "size_bytes": 8961,
+      "sha256": "2c545ab96bb71f9f5acbd94a583cd32c71cdf865869b5d090e0bff08ed8445fd"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/faithscore_execution_blocker.json",
+      "size_bytes": 1379,
+      "sha256": "6d1d6880f641b5f74a3ff14f38ca2b2ab94eca1a42977ce6e36ba7e2550d2005"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/figures/crn_ablation_comparison.png",
+      "size_bytes": 123432,
+      "sha256": "ddda46e4b77fc24cae19a469f13d2743b158f468e4ccda85863214db0627b323"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/figures/crn_architecture.png",
+      "size_bytes": 98853,
+      "sha256": "ea6abfd2fdbb6b39c141129907ef8aeb7ef72b73076f8cfa008d036619ae3849"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/figures/mhal_parser_category_results.png",
+      "size_bytes": 70279,
+      "sha256": "0875552bf7f9a3bbeff266c665d6fb967c014aa2c2365f99766a46560ae89e48"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/frozen_split_report.json",
+      "size_bytes": 2110,
+      "sha256": "58c9fa4ccbf46023da29ab4bbf23c562ca0dca8a17e61e2a17d770be93ec8eac"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/local_image_overlap.json",
+      "size_bytes": 655,
+      "sha256": "e80ed430578d4d90e0075516bdb271a2682588d6001965f53afd63d00e5ffdf2"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_embedded_split_report.json",
+      "size_bytes": 6471,
+      "sha256": "6b337d16bb8d871e0d3a5963057e2c0b01af4d66e564d1b96a9ecdfdf9eddd37"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_frozen_split_report.json",
+      "size_bytes": 3173,
+      "sha256": "df4a3f99f7da799cd12c132ab5048663c93cd726f6424384a025a3c5f8bfe7aa"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/baseline_comparison.png",
+      "size_bytes": 84039,
+      "sha256": "834d405ce2936f4b9dd2e846434b1a01d181db8d8faf18c27be78a415e14d836"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_full.pt",
+      "size_bytes": 28489,
+      "sha256": "3a835670c6bee63706c1b82d757f7f051b84c1a9a066b3612e268a28b34cd897"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_full_history.json",
+      "size_bytes": 2946,
+      "sha256": "701f26c78afbe1e498eef1e68db70c87fdd6cae225244da2c105b20d51baced6"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_claim_category.pt",
+      "size_bytes": 28775,
+      "sha256": "a6212d2713041ac4f6aee050d426774b896597c0245ecac49017b50f3142a53f"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_claim_category_history.json",
+      "size_bytes": 1506,
+      "sha256": "a17c06c47e1ebaf099c0c646af4eaf3169b6bea6661a73730abe93722de51f64"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_clip.pt",
+      "size_bytes": 28555,
+      "sha256": "ff1ab2b5292113814605bb530e39ee68f6bfd0e1467daffcb6f9fef59252aa17"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_clip_history.json",
+      "size_bytes": 1723,
+      "sha256": "b58bb2f979e6dd2778f3293dced47a0221a73af4fb7bba93bff4c560c077e9a1"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_owlv2.pt",
+      "size_bytes": 28577,
+      "sha256": "70b09dcddac06431a10df91fe213a8730ac3983a4d4cd04da822406a7494266c"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_owlv2_history.json",
+      "size_bytes": 2512,
+      "sha256": "fabe5580ee53682d4971d07940b0e75a844725c791a0bc56f487580af0f5491f"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_transformation_stability.pt",
+      "size_bytes": 29059,
+      "sha256": "d4ca767685a3ba731870de4ea1ffd749ffbdf8e803273daacceb652b6cffa7c8"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_no_transformation_stability_history.json",
+      "size_bytes": 2946,
+      "sha256": "701f26c78afbe1e498eef1e68db70c87fdd6cae225244da2c105b20d51baced6"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_original_image_only.pt",
+      "size_bytes": 24531,
+      "sha256": "af628f47c90c0a2df241d1404565dae388449b3fe7e4dd798819a8702dbd5f19"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/crn_original_image_only_history.json",
+      "size_bytes": 2511,
+      "sha256": "8d6269b9a1073f1cd167aaf0bee5817077dde3f594ea14145c2d68da0a96a591"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/residual_crn.pt",
+      "size_bytes": 28577,
+      "sha256": "6856452b61d08c802a3cd6a8c09f61af838d2c38d4a66971c342b1f639543683"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/residual_crn_history.json",
+      "size_bytes": 2365,
+      "sha256": "4e09d00f8682f81cc806d9961440af1826ace0865abb100e134d4a936d6131c5"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/shallow_neural_network.pt",
+      "size_bytes": 10419,
+      "sha256": "54b9cdb174305b9b7eb1ee2bb6b7b1141cbbe28779f3fbc78fb9c44d2814275a"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/checkpoints/shallow_neural_network_history.json",
+      "size_bytes": 4809,
+      "sha256": "8a1df9b14d154b74463860a64aa6e7baeb1331d51b4063fbc1bd2a1937ecff69"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/comparison.csv",
+      "size_bytes": 3486,
+      "sha256": "3db486651433e2ccc901759fb1cb19872ab89a3344246963412d920bc7bb99bb"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/comparison.json",
+      "size_bytes": 183682,
+      "sha256": "f84976aae31a85e0f402281af847e3e8edcf8afc7cb775b56c3b394c52623c08"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/crn_full_confusion_matrix.png",
+      "size_bytes": 36172,
+      "sha256": "1c7227bfa0a7b71a9561411b4f70902d5f769512008044675cb93694c1115a70"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/detector_only_confusion_matrix.png",
+      "size_bytes": 37733,
+      "sha256": "552aaf2f49353dd5ec5f19a8f3d3860874b8e688d05c3f7c931d91bf25e3bd9d"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/logistic_regression_full_confusion_matrix.png",
+      "size_bytes": 40416,
+      "sha256": "83ee4b54b1a54ebf042b763b5e182c2b4300150f8e3b4a843007fb17a9e74727"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/mhal_model_comparison/training_curves.png",
+      "size_bytes": 144495,
+      "sha256": "c7173d4472898f3cc62f9d2dd48ef8dec2aee6a25110216216077ebbb517732e"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/regression_test_report.json",
+      "size_bytes": 471,
+      "sha256": "3bd5aa042ec208ce0519eeb6635e2b6aac9a0b551d75bb969f96f8f7f5d54ad2"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_caption_subset_report.json",
+      "size_bytes": 1654,
+      "sha256": "610e6b6469984410e2044813f8dc6737d534fd1637a72df8490ada124ec0061b"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/baseline_comparison.png",
+      "size_bytes": 86749,
+      "sha256": "a69e0e4c2a64ace642f6431f3c2b6b22e8c4b43110f04eea03207130b2b33ee9"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_full.pt",
+      "size_bytes": 28489,
+      "sha256": "ea299776baa92112a4c117f8beef01aed123b0570de7119c74604672ab125315"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_full_history.json",
+      "size_bytes": 2395,
+      "sha256": "2bf67af7803739ccf7be20310347d4b98104845db8e65042bac68c96e40ae322"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_claim_category.pt",
+      "size_bytes": 28775,
+      "sha256": "b55308ae193e1bc4173481d1bbde9e32fb8452299ec5636fc26c63046cb1bf46"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_claim_category_history.json",
+      "size_bytes": 2395,
+      "sha256": "2bf67af7803739ccf7be20310347d4b98104845db8e65042bac68c96e40ae322"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_clip.pt",
+      "size_bytes": 28555,
+      "sha256": "0ab7353c1566e6fd25899ee7ffa4b848936f30e10c13bab95311cddd81996d1c"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_clip_history.json",
+      "size_bytes": 2323,
+      "sha256": "a87913f2c92b98e22233b46264ae76b6a4b1a53c137d11ab82ca7c518b210fbf"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_owlv2.pt",
+      "size_bytes": 28577,
+      "sha256": "f5f70bad5acafae45a6986b3b6db1fa0a530535a71fa6606bbb182ce61c83941"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_owlv2_history.json",
+      "size_bytes": 2249,
+      "sha256": "1f4a64563e70c64ccb95154df026f975b7038538d129ba08bf91842d1436cde9"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_transformation_stability.pt",
+      "size_bytes": 29059,
+      "sha256": "13cb208d3f40d27afff20cd5aa13c1529a8324120f2aa84e9794c821eabae721"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_no_transformation_stability_history.json",
+      "size_bytes": 2253,
+      "sha256": "19238c82f10227496403fcdedd4dd2cd5b2c38185eae7900206c208a69650b95"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_original_image_only.pt",
+      "size_bytes": 24531,
+      "sha256": "15831e4f1622a05ee6acb2c998b6c73bb1d158a184484560f3b733062a98ea86"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/crn_original_image_only_history.json",
+      "size_bytes": 2469,
+      "sha256": "7c2b0c30eb1bb49b6246902a2f418574bc18bf8f613a1b95ee6034ef85ecc19f"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/residual_crn.pt",
+      "size_bytes": 28577,
+      "sha256": "b3fcdb1131230df1ea39a19dfecbaf0580bd62ef953d82d91fd5a9a290db038f"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/residual_crn_history.json",
+      "size_bytes": 2397,
+      "sha256": "d0899c4e6918f5146d667ef06fffa41fdb1da0f9088d43940cf2f9b6fa0d881c"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/shallow_neural_network.pt",
+      "size_bytes": 10355,
+      "sha256": "c05bf00d8012e92f57bfb31b78f07d36c996546e078891cfe829bb0d6b9ac619"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/checkpoints/shallow_neural_network_history.json",
+      "size_bytes": 2103,
+      "sha256": "196ce59d98a0ed033d8a697c5825d84d8bdf38d5de47f58efb89a54816a813ac"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/comparison.csv",
+      "size_bytes": 3537,
+      "sha256": "4c3e98789b8488464ef0082d8bf7c455bad6d093311a68bb9e95745ba9355644"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/comparison.json",
+      "size_bytes": 160159,
+      "sha256": "fe18f5856f996a79270b0048d9fe45a481e7f12be8d3f850ff4fce4e8a369f00"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/crn_full_confusion_matrix.png",
+      "size_bytes": 36966,
+      "sha256": "11d61ce2e3c4dac6ce78b0dd4f842695fc9ea7bfb8723928d215130bf4efabb2"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/detector_only_confusion_matrix.png",
+      "size_bytes": 37678,
+      "sha256": "55735844fefca25d047c976887057502fa189f1b70fe4b8fb79ce09959d701f1"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/logistic_regression_full_confusion_matrix.png",
+      "size_bytes": 39770,
+      "sha256": "bc83ff01003fef5e3a2f2ba2f0e839bfe9c4c3d4139637bcabed65f77124a89c"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/results/repope_model_comparison/training_curves.png",
+      "size_bytes": 122451,
+      "sha256": "391cd486f3c98af3fdea5e234d557e9192f3cff81d392d0b620165d37e2fd348"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/audit_local_image_overlap.py",
+      "size_bytes": 4367,
+      "sha256": "9c62dd53ed982e2aa18a5a8489b7a71d43aebb3fa6ca2b1f55105825dfac77eb"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/build_phase31_report.ps1",
+      "size_bytes": 23138,
+      "sha256": "325320313ec9dfce7901a2fe036675bd4836d561391c267345e288ee18091c9b"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/create_checkpoint_inventory.py",
+      "size_bytes": 2277,
+      "sha256": "99b05f56c0632b40536640b9c4869b9053c8ebf17cb48c8725d6d5dff51f9ef6"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/create_phase31_figures.py",
+      "size_bytes": 5818,
+      "sha256": "488c4b61a3301fa2a4b5d4bb1129ee6285c076c50dee98c8f4e38ca779928d8e"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/create_phase31_review_archive.py",
+      "size_bytes": 5673,
+      "sha256": "bdf3510fcb2dd66c581c5464b798965803f04d1b14b0c9a397c137609a47aea5"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/extract_mhal_image_subset.py",
+      "size_bytes": 11262,
+      "sha256": "5c43ede8f923fa3760abb86085d2ea84703f0219b290fdf2a5334a5798651365"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/extract_mhal_segment_features.py",
+      "size_bytes": 13585,
+      "sha256": "d7e208f689b1ab8237cbf5f8e4588a26e7b08013f4cfceac6a4d89f442ba883f"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/prepare_mhal_segment_manifest.py",
+      "size_bytes": 8895,
+      "sha256": "94df304a505c853028949a6d4a2226b93b08e51c77f612d6d329df4fc95746e8"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/select_caption_complete_subset.py",
+      "size_bytes": 3352,
+      "sha256": "88a445de283b99e7da332d2095b7cfdb1339c1fc8dcd53ae2d785fd44e75ff32"
+    },
+    {
+      "path": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/scripts/train_evaluate_repope.py",
+      "size_bytes": 38302,
+      "sha256": "ac6b769eace54c57fa76c08a790a68b087c47a5bbf179679e2b55a29673d2900"
+    }
+  ],
+  "excluded": [
+    "Extracted COCO image files and source images",
+    "Model weights and model cache directories",
+    "Raw third-party repository checkouts and incomplete Hugging Face Parquet shards",
+    "FaithScore annotation sample with unresolved row-level redistribution terms",
+    "HalDec/HalCap records because dataset licensing and release identity remain unresolved",
+    "Per-image extraction caches and document-render QA intermediates"
+  ]
+}

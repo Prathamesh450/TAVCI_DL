@@ -1,0 +1,5 @@
+tqdm
+pycocoevalcap>=1.2        # METEOR also needs Java (java -version)
+pandas>=2.0
+scikit-learn>=1.3         # LogisticRegression, Ridge, scaling and benchmark baselines
+# datasets             # only for scripts/export_public_subset.py

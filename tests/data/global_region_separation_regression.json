@@ -1,0 +1,102 @@
+{
+  "fixture_type": "sanitized_run_regression",
+  "source_run_date": "2026-11-16",
+  "image_included": false,
+  "source_artifact_paths_included": false,
+  "global_candidate_captions": {
+    "original": "The image depicts an animated character with long, dark hair and glowing blue eyes. The character is wearing a dark outfit with a white emblem on the chest. In front of the character is a glowing purple object with Chinese characters on it. The background is dark, suggesting a nighttime setting.",
+    "denoised": "The image depicts an animated character with long, dark hair and glowing eyes, wearing a dark outfit. The character is holding a glowing object in front of them, which appears to be a sword with a glowing purple light emanating from it. The background is dark, suggesting a nighttime or dimly lit setting.",
+    "sharpened": "The image depicts an animated character with long, dark hair and glowing blue eyes, wearing a dark outfit with a white emblem on the chest. The character is holding a glowing, purple object in front of them, which appears to be a sword. The background is dark and indistinct, suggesting a nighttime or dimly lit setting.",
+    "brightness_contrast": "The image depicts an animated character with long, dark hair and a serious expression. The character is wearing a dark outfit with a white emblem on the chest. The character's hands are clenched into fists, and there is a glowing purple object in front of them. The background is dark, suggesting a nighttime setting.",
+    "gamma": "The image depicts an animated character with long, dark hair and glowing purple eyes. The character is wearing a dark outfit with a white emblem on the chest. The character's hands are clenched into fists, and there is a glowing purple object in front of them. The background is dark, suggesting a nighttime setting."
+  },
+  "reported_original_global_caption_claims": 18,
+  "reported_original_candidate_aggregate_claims": 46,
+  "supplemental_regions": [
+    {
+      "view_id": "region0",
+      "crop_coordinates": [371.5, 317.5, 595.5, 541.5],
+      "generated_caption": "The image shows a close-up of a character's face with a dark background, and the character is wearing a mask. The text \"御剑\" is visible on the mask.",
+      "reported_claim_count": 8
+    },
+    {
+      "view_id": "region1",
+      "crop_coordinates": [234.5, 333.0, 458.5, 557.0],
+      "generated_caption": "The image shows a close-up of a person's foot wearing a sock, with a dark, possibly wet surface in the background.",
+      "reported_claim_count": 7
+    },
+    {
+      "view_id": "region2",
+      "crop_coordinates": [0.0, 0.0, 1024.0, 576.0],
+      "generated_caption": "The image shows an animated character with glowing purple eyes and a glowing sword in front of them. The character is wearing a dark outfit with a white emblem on the chest.",
+      "reported_claim_count": 13
+    }
+  ],
+  "sword_evidence": {
+    "original_global_caption_mentions_sword": false,
+    "denoised_global_caption_mentions_sword": true,
+    "sharpened_global_caption_mentions_sword": true,
+    "independent_detector_reported_sword": true,
+    "combined_support_strength_uncalibrated": 0.5515
+  },
+  "corrected_global_candidate_claim_counts": {
+    "original": 18,
+    "denoised": 20,
+    "sharpened": 25,
+    "brightness_contrast": 20,
+    "gamma": 22
+  },
+  "corrected_selection_replay": {
+    "selected": "original",
+    "selection_margin": 1.0,
+    "denoised": {
+      "shared_semantic_slots": 32,
+      "original_supported_slots": 0,
+      "new_supported_slots": 1,
+      "new_partially_supported_slots": 1,
+      "retained_original_supported_slots": 2,
+      "lost_original_supported_slots": 1,
+      "original_supported_retention": 0.667,
+      "net_evidence_advantage": 0.5,
+      "required_new_supported_slots": 2,
+      "eligible": false
+    },
+    "sharpened": {
+      "shared_semantic_slots": 32,
+      "original_supported_slots": 0,
+      "new_supported_slots": 1,
+      "new_partially_supported_slots": 1,
+      "retained_original_supported_slots": 3,
+      "lost_original_supported_slots": 0,
+      "original_supported_retention": 1.0,
+      "net_evidence_advantage": 1.5,
+      "required_new_supported_slots": 2,
+      "eligible": false
+    },
+    "brightness_contrast": {
+      "shared_semantic_slots": 32,
+      "original_supported_slots": 0,
+      "new_supported_slots": 0,
+      "new_partially_supported_slots": 0,
+      "retained_original_supported_slots": 3,
+      "lost_original_supported_slots": 0,
+      "original_supported_retention": 1.0,
+      "net_evidence_advantage": 0.0,
+      "required_new_supported_slots": 2,
+      "eligible": false
+    },
+    "gamma": {
+      "shared_semantic_slots": 32,
+      "original_supported_slots": 0,
+      "new_supported_slots": 0,
+      "new_partially_supported_slots": 0,
+      "retained_original_supported_slots": 3,
+      "lost_original_supported_slots": 0,
+      "original_supported_retention": 1.0,
+      "net_evidence_advantage": 0.0,
+      "required_new_supported_slots": 2,
+      "eligible": false
+    }
+  },
+  "limitations": "Replay reuses recorded original-image evidence labels and heuristic support values. It is not a new inference, human evaluation, or calibrated result."
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavci.local/schemas/tavci_projector_execution_evidence_v1.schema.json",
+  "title": "TAVCI Source-Instrumented llama.cpp Projector Evidence v1",
+  "description": "Versioned event records proposed for a separately built and independently reviewed llama.cpp runtime. Synthetic instances are parser fixtures, not live execution evidence.",
+  "oneOf": [
+    {"$ref": "#/$defs/projectorLoad"},
+    {"$ref": "#/$defs/tensorPlacement"},
+    {"$ref": "#/$defs/graphAssignment"},
+    {"$ref": "#/$defs/graphExecution"}
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "envelope": {
+      "type": "object",
+      "required": ["schema_version", "source_revision", "instrumentation_id", "profile_id", "process_id", "launch_id", "model_load_id", "model_sha256", "projector_sha256", "model_alias", "sequence", "event_type"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "source_revision": {"const": "a956a852c9c8bc1fb07206364838ddef299178c0"},
+        "instrumentation_id": {"const": "tavci-mmproj-attestation-v1"},
+        "profile_id": {"const": "llama-b12387-a956a852c-tavci-mmproj-attest-v1"},
+        "process_id": {"type": "integer", "minimum": 1},
+        "launch_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "model_load_id": {"type": "string", "minLength": 1, "maxLength": 192},
+        "model_sha256": {"$ref": "#/$defs/sha256"},
+        "projector_sha256": {"$ref": "#/$defs/sha256"},
+        "model_alias": {"type": "string", "minLength": 1, "maxLength": 128},
+        "sequence": {"type": "integer", "minimum": 1},
+        "event_type": {"enum": ["projector_load", "projector_tensor_placement", "projector_graph_assignment", "projector_graph_execution"]}
+      }
+    },
+    "projectorLoad": {
+      "allOf": [
+        {"$ref": "#/$defs/envelope"},
+        {"type": "object", "required": ["status", "projector_type", "requested_gpu", "selected_device_name", "selected_device_type"], "properties": {
+          "event_type": {"const": "projector_load"}, "status": {"enum": ["loaded", "failed"]},
+          "projector_type": {"const": "QWEN25VL"}, "requested_gpu": {"type": "boolean"},
+          "selected_device_name": {"type": "string", "minLength": 1}, "selected_device_type": {"enum": ["CPU", "GPU", "IGPU", "ACCEL", "META", "UNKNOWN"]}
+        }}
+      ], "unevaluatedProperties": false
+    },
+    "tensorPlacement": {
+      "allOf": [
+        {"$ref": "#/$defs/envelope"},
+        {"type": "object", "required": ["status", "backend_name", "device_type", "device_name", "tensor_count", "weight_bytes"], "properties": {
+          "event_type": {"const": "projector_tensor_placement"}, "status": {"enum": ["allocated", "allocation_unavailable"]},
+          "backend_name": {"type": "string", "minLength": 1}, "device_type": {"enum": ["CPU", "GPU", "IGPU", "ACCEL", "META", "UNKNOWN"]},
+          "device_name": {"type": "string", "minLength": 1}, "tensor_count": {"type": "integer", "minimum": 0}, "weight_bytes": {"type": "integer", "minimum": 0}
+        }}
+      ], "unevaluatedProperties": false
+    },
+    "nodeAssignment": {
+      "type": "object", "additionalProperties": false,
+      "required": ["node_index", "op", "backend_name", "device_type", "device_name", "is_view"],
+      "properties": {
+        "node_index": {"type": "integer", "minimum": 0}, "op": {"type": "string", "minLength": 1, "not": {"enum": ["GGML_OP_NONE", "GGML_OP_RESHAPE", "GGML_OP_VIEW", "GGML_OP_PERMUTE", "GGML_OP_TRANSPOSE"]}},
+        "backend_name": {"type": "string", "minLength": 1}, "device_type": {"enum": ["CPU", "GPU", "IGPU", "ACCEL", "META", "UNKNOWN"]},
+        "device_name": {"type": "string", "minLength": 1}, "is_view": {"const": false}
+      }
+    },
+    "graphAssignment": {
+      "allOf": [
+        {"$ref": "#/$defs/envelope"},
+        {"type": "object", "required": ["status", "graph_id", "nodes", "operation_count", "assignment_sha256"], "properties": {
+          "event_type": {"const": "projector_graph_assignment"}, "status": {"enum": ["assigned", "failed"]},
+          "graph_id": {"type": "string", "minLength": 1}, "nodes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/nodeAssignment"}},
+          "operation_count": {"type": "integer", "minimum": 1}, "assignment_sha256": {"$ref": "#/$defs/sha256"}
+        }}
+      ], "unevaluatedProperties": false
+    },
+    "graphExecution": {
+      "allOf": [
+        {"$ref": "#/$defs/envelope"},
+        {"type": "object", "required": ["status", "graph_id", "synchronized", "scheduler_status", "operation_count", "assignment_sha256"], "properties": {
+          "event_type": {"const": "projector_graph_execution"}, "status": {"enum": ["success", "failed", "allocation_failed"]},
+          "graph_id": {"type": "string", "minLength": 1}, "synchronized": {"type": "boolean"},
+          "scheduler_status": {"type": "string", "minLength": 1}, "operation_count": {"type": "integer", "minimum": 0},
+          "assignment_sha256": {"type": "string"}
+        }}
+      ], "unevaluatedProperties": false
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "fixed_rule": {
+    "accuracy": 0.43448275862068964,
+    "confusion_matrix": [
+      [
+        7,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        16,
+        14,
+        9,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        30,
+        0,
+        0
+      ],
+      [
+        13,
+        0,
+        8,
+        11,
+        0
+      ],
+      [
+        17,
+        0,
+        3,
+        3,
+        1
+      ]
+    ],
+    "n": 145,
+    "per_class": {
+      "0": {
+        "f1": 0.20289855072463764,
+        "precision": 0.12280701754385964,
+        "recall": 0.5833333333333334,
+        "support": 12
+      },
+      "1": {
+        "f1": 0.49122807017543857,
+        "precision": 0.7777777777777778,
+        "recall": 0.358974358974359,
+        "support": 39
+      },
+      "2": {
+        "f1": 0.6451612903225806,
+        "precision": 0.5454545454545454,
+        "recall": 0.7894736842105263,
+        "support": 38
+      },
+      "3": {
+        "f1": 0.4782608695652174,
+        "precision": 0.7857142857142857,
+        "recall": 0.34375,
+        "support": 32
+      },
+      "4": {
+        "f1": 0.07999999999999999,
+        "precision": 1.0,
+        "recall": 0.041666666666666664,
+        "support": 24
+      }
+    }
+  },
+  "fixed_rule_thresholds": {
+    "blur_laplacian_variance_below": 30,
+    "low_contrast_p95_p5_below": 52,
+    "low_light_mean_gray_below": 90,
+    "noise_residual_std_above": 13
+  },
+  "image_statistics_features": [
+    "gray mean",
+    "gray standard deviation",
+    "p95-p5 range",
+    "Laplacian variance",
+    "Gaussian residual standard deviation",
+    "mean RGB range",
+    "dark-pixel fraction",
+    "bright-pixel fraction"
+  ],
+  "image_statistics_logistic_regression": {
+    "reason": "No module named 'sklearn'",
+    "status": "unavailable"
+  },
+  "measured_benefit_baselines": {
+    "always_no_enhancement": {
+      "recommendation": {
+        "benefit_threshold": 0.0,
+        "mean_benefit_mae": 0.0272869246985918,
+        "n": 145,
+        "predicted_no_enhancement_rate": 1.0,
+        "target_no_enhancement_rate": 0.10344827586206896,
+        "top1_recommendation_accuracy_including_none": 0.10344827586206896
+      },
+      "recommendation_utility": {
+        "mean_oracle_benefit": 0.04849129005285697,
+        "mean_realized_selected_benefit": 0.0,
+        "mean_regret_to_oracle": 0.04849129005285697,
+        "n": 145,
+        "no_enhancement_rate": 1.0,
+        "operator_selection_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "none": 145
+        },
+        "selected_operator_or_none_accuracy": 0.10344827586206896,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.0
+      },
+      "scalar_mae": 0.0272869246985918
+    },
+    "constant_train_mean_per_operator": {
+      "operator_order": [
+        "denoising",
+        "sharpening",
+        "brightness_contrast",
+        "gamma"
+      ],
+      "recommendation": {
+        "benefit_threshold": 0.0,
+        "mean_benefit_mae": 0.02864887190383334,
+        "n": 145,
+        "predicted_no_enhancement_rate": 0.0,
+        "target_no_enhancement_rate": 0.10344827586206896,
+        "top1_recommendation_accuracy_including_none": 0.3586206896551724
+      },
+      "recommendation_utility_at_validation_threshold": {
+        "mean_oracle_benefit": 0.04849129005285697,
+        "mean_realized_selected_benefit": 0.011732387846529543,
+        "mean_regret_to_oracle": 0.03675890220632742,
+        "n": 145,
+        "no_enhancement_rate": 0.0,
+        "operator_selection_counts": {
+          "0": 145,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "none": 0
+        },
+        "selected_operator_or_none_accuracy": 0.3586206896551724,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.45517241379310347
+      },
+      "recommendation_utility_at_zero": {
+        "mean_oracle_benefit": 0.04849129005285697,
+        "mean_realized_selected_benefit": 0.011732387846529543,
+        "mean_regret_to_oracle": 0.03675890220632742,
+        "n": 145,
+        "no_enhancement_rate": 0.0,
+        "operator_selection_counts": {
+          "0": 145,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "none": 0
+        },
+        "selected_operator_or_none_accuracy": 0.3586206896551724,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.45517241379310347
+      },
+      "scalar_mae": 0.02864887190383334,
+      "train_mean_benefit": [
+        0.010595073168854318,
+        -0.010280563444566043,
+        -0.002117419433133018,
+        0.0004584829968406386
+      ],
+      "validation_tuned_threshold": 0.0
+    },
+    "image_statistics_ridge": {
+      "fit_scope": "train only; standardized features and multi-output ridge coefficients",
+      "recommendation": {
+        "benefit_threshold": 0.0,
+        "mean_benefit_mae": 0.029245280561086003,
+        "n": 145,
+        "predicted_no_enhancement_rate": 0.13793103448275862,
+        "target_no_enhancement_rate": 0.10344827586206896,
+        "top1_recommendation_accuracy_including_none": 0.31724137931034485
+      },
+      "recommendation_utility_at_validation_threshold": {
+        "mean_oracle_benefit": 0.04849129005285697,
+        "mean_realized_selected_benefit": 0.01038569646665915,
+        "mean_regret_to_oracle": 0.038105593586197826,
+        "n": 145,
+        "no_enhancement_rate": 0.6,
+        "operator_selection_counts": {
+          "0": 58,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "none": 87
+        },
+        "selected_operator_or_none_accuracy": 0.2482758620689655,
+        "threshold": 0.011433364667538986,
+        "unhelpful_selection_rate": 0.15862068965517243
+      },
+      "recommendation_utility_at_zero": {
+        "mean_oracle_benefit": 0.04849129005285697,
+        "mean_realized_selected_benefit": 0.011348353047981711,
+        "mean_regret_to_oracle": 0.03714293700487526,
+        "n": 145,
+        "no_enhancement_rate": 0.13793103448275862,
+        "operator_selection_counts": {
+          "0": 101,
+          "1": 16,
+          "2": 2,
+          "3": 6,
+          "none": 20
+        },
+        "selected_operator_or_none_accuracy": 0.31724137931034485,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.3931034482758621
+      },
+      "ridge_alpha": 10.0,
+      "scalar_mae": 0.029245280561086003,
+      "validation_tuned_threshold": 0.011433364667538986
+    },
+    "test_complete_samples": 145,
+    "train_complete_samples": 624,
+    "validation_complete_samples": 132
+  },
+  "schema": "tavci-phase28-dacnn-baselines-v1",
+  "test_samples": 145,
+  "test_source_families": 35,
+  "train_samples": 624
+}

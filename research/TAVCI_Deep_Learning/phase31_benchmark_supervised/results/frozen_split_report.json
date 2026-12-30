@@ -1,0 +1,54 @@
+{
+  "assignment": "300/75/50/75 image families; seeded family shuffle",
+  "dataset": "MM-Hallu/RePOPE",
+  "families": 500,
+  "feature_label_leakage_check": "feature rows were required to have ground_truth_label=null and label_source=null before join",
+  "frozen_at_utc": "2026-12-27T02:14:22.792673+00:00",
+  "group_disjoint": true,
+  "group_key": "image_family",
+  "label_counts": {
+    "correct": 1203,
+    "incorrect": 3576
+  },
+  "label_source": "benchmark-provided corrected RePOPE labels; two-human-labeler consensus per release paper",
+  "phase31_manifest": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\data\\frozen_repope_manifest.jsonl",
+  "phase31_manifest_sha256": "a97db2bdbb00e62738e47d02dc01235b5190a963b5aa4cca5906b8e37010dc13",
+  "prior_dataset_use": "The same public RePOPE rows were explored in Phase 29 under a different frozen split; this Phase 31 split is new but not a never-seen project-level benchmark.",
+  "rows": 4779,
+  "schema": "tavci-phase31-frozen-split-v1",
+  "split_counts": {
+    "calibration": {
+      "correct": 120,
+      "families": 50,
+      "incorrect": 352,
+      "incorrect_rate": 0.7457627118644068,
+      "rows": 472
+    },
+    "test": {
+      "correct": 191,
+      "families": 75,
+      "incorrect": 524,
+      "incorrect_rate": 0.7328671328671329,
+      "rows": 715
+    },
+    "train": {
+      "correct": 715,
+      "families": 300,
+      "incorrect": 2155,
+      "incorrect_rate": 0.7508710801393729,
+      "rows": 2870
+    },
+    "validation": {
+      "correct": 177,
+      "families": 75,
+      "incorrect": 545,
+      "incorrect_rate": 0.7548476454293629,
+      "rows": 722
+    }
+  },
+  "split_seed": 3101,
+  "task_scope": "yes/no object existence claims only; not natural-caption claims or broad hallucination categories",
+  "unique_image_manifest": "research\\TAVCI_Deep_Learning\\phase31_benchmark_supervised\\data\\repope_image_manifest.jsonl",
+  "unique_image_manifest_rows": 500,
+  "unique_image_manifest_sha256": "45490741523d016b39558eeb5cf7564306fac670f29c49a0955ffc03d05c5eff"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "tavci-phase31-faithscore-execution-status-v1",
+  "official_repository": "https://github.com/bcdnlp/FAITHSCORE",
+  "official_repository_commit": "52179e5cfd3721b017132c5d90c1a639c5627480",
+  "official_implementation_inspected": true,
+  "official_inference_run": false,
+  "official_faithscore_result": null,
+  "blockers": [
+    "modelscope and its multimodal dependencies are not installed in the available project environment",
+    "no OpenAI API credential is present for the official fact extraction path",
+    "no local LLaMA 2 7B or LLaVA 1.5 weights are available for the local extraction/visual entailment paths"
+  ],
+  "reference_annotation_records": 180,
+  "reference_image_ids": 30,
+  "shared_image_ids_with_repope_source": ["506483"],
+  "shared_image_ids_with_repope_caption_complete_subset": [],
+  "shared_image_ids_with_selected_mhal": [],
+  "fair_head_to_head_possible": false,
+  "reason": "One source-image overlap is outside the feature-eligible RePOPE subset. The M-HalDetect span task is not atomic-fact evaluation. No compatible shared subset or official prediction score is available.",
+  "annotation_sample_redistributed": false,
+  "annotation_license_note": "The official repository has an MIT code license, but the annotation file has no separate row-level license statement. It is excluded from the review archive pending license clarity."
+}

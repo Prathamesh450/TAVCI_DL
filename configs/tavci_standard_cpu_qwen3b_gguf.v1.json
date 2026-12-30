@@ -1,0 +1,62 @@
+{
+  "schema": "tavci-standard-cpu-qwen3b-gguf-profile-v1",
+  "profile_id": "tavci-standard-cpu-qwen2.5-vl-3b-q4km-v1",
+  "scope": {
+    "analysis_mode": "standard",
+    "execution_device": "cpu",
+    "research_output": false,
+    "remote_inference": false,
+    "cuda_required": false
+  },
+  "registry_key": "gguf-qwen2.5-vl-3b-cpu",
+  "executable": {
+    "path": "llama-server.exe",
+    "environment_override": "EAIC_STANDARD_CPU_LLAMA_SERVER",
+    "sha256": "1c7872a83a1dc2db2334734b15a38540e3a0279e16093d4fb0ef37d40939e387",
+    "version": "1.0.0-dev",
+    "build": 12387,
+    "source_commit": "a956a852c9c8bc1fb07206364838ddef299178c0"
+  },
+  "assets": {
+    "model_path": "models/gguf/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+    "model_sha256": "d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12",
+    "projector_path": "models/gguf/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+    "projector_sha256": "980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904"
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8094,
+    "alias": "tavci-qwen2.5-vl-3b-cpu",
+    "context_size": 2048,
+    "threads": 8,
+    "batch_size": 512,
+    "ubatch_size": 128,
+    "parallel": 1,
+    "gpu_layers": 0,
+    "device": "none",
+    "mmproj_device": "none",
+    "mmproj_offload": false,
+    "kv_offload": false,
+    "local_only": true,
+    "automatic_downloads": false
+  },
+  "resource_policy": {
+    "minimum_available_ram_gib": 3.0,
+    "windows_ram_reserve_gib": 3.0,
+    "reserve_is_not_subtracted_twice": true,
+    "model_runtime_overhead_gib": 0.35,
+    "context_and_image_workspace_gib": 0.45,
+    "request_headroom_gib": 0.5,
+    "memory_estimate_status": "provisional_until_cpu_smoke_measurement",
+    "maximum_inflight_requests": 1,
+    "maximum_resource_telemetry_age_seconds": 30,
+    "require_gpu_vram_measurement": false
+  },
+  "api": {
+    "request_timeout_seconds": 180,
+    "maximum_image_pixels": 40000000,
+    "require_process_owned_listener": true,
+    "require_model_alias": true,
+    "require_successful_multimodal_smoke_for_analyse": false
+  }
+}

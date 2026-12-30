@@ -1,0 +1,31 @@
+{
+  "schema": "tavci-caption-reconstruction-development-v1",
+  "policy_id": "tavci-evidence-guided-reconstruction-v1",
+  "scope": {
+    "analysis_mode": "standard",
+    "verification_strategy": "self",
+    "research_output": false,
+    "frozen_research_conditions": false
+  },
+  "claim_extraction": {
+    "policy_id": "tavci-development-hybrid-claims-v1",
+    "model_assisted_extraction": false,
+    "source_spans_required": true,
+    "reject_ambiguous_coreference": true,
+    "deduplicate_by_assertion_identity": true
+  },
+  "verification": {
+    "strategy": "self",
+    "image_view": "original",
+    "independent_evidence": false,
+    "uncertain_is_not_contradicted": true
+  },
+  "reconstruction": {
+    "realization": "deterministic_claim_templates",
+    "post_validation": "exact_approved_template_comparison",
+    "max_model_calls_per_image": 20,
+    "max_concurrent_analyses": 1,
+    "max_live_development_images": 5,
+    "no_automatic_retry": true
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "protocol_id": "TAVCI-CLAIM-ANNOTATION",
+  "protocol_version": "1.3.0",
+  "creation_date": "2026-11-22",
+  "annotation_template_version": "3.0.0",
+  "research_question": "Does claim-level instability across controlled classical image transformations help identify unsupported image-caption claims more effectively than original-image uncertainty and seeded random selection under an equal inspection budget?",
+  "experimental_unit": "image; claims are nested within image",
+  "annotation_unit": "one untouched original image plus one atomic eligible assertion per annotator; omission facts use a separate record_type and are outside the E/F/G pool",
+  "canonical_truth_labels": [
+    {
+      "label": "supported",
+      "definition": "The untouched original image visibly supports the assertion at its stated specificity."
+    },
+    {
+      "label": "contradicted_unsupported",
+      "definition": "The original contradicts the assertion or does not support it at the asserted specificity; note direct contradiction versus insufficient visual support."
+    },
+    {
+      "label": "ambiguous",
+      "definition": "Multiple plausible readings remain from the original image."
+    },
+    {
+      "label": "not_assessable",
+      "definition": "The pixels or image quality do not permit a responsible visual judgment."
+    }
+  ],
+  "legacy_truth_aliases": {
+    "unsupported": "contradicted_unsupported",
+    "not_visually_determinable": "not_assessable"
+  },
+  "unresolved_semantics": "unresolved is a missing/incomplete annotation or adjudication state, never a truth label; it is never mapped to supported or zero.",
+  "original_image_evidence_policy": {
+    "authority": "untouched original RGB image only",
+    "prohibited_evidence": [
+      "transformed images",
+      "outside knowledge",
+      "model confidence or verdicts",
+      "caption preference",
+      "selector outputs"
+    ],
+    "unobservable_detail": "do not infer falsehood solely from non-visibility; use ambiguous or not_assessable per definitions."
+  },
+  "annotator_blinding": {
+    "must_not_see": [
+      "selector identity E/F/G",
+      "whether the assertion was selected by any selector",
+      "selector score, ranking, or rank position",
+      "caption condition or transformation provenance",
+      "model predictions, confidence, or diagnostics",
+      "other annotators responses",
+      "data-manager metadata"
+    ],
+    "may_see": [
+      "untouched original image",
+      "one atomic eligible assertion",
+      "claim type when useful for interpretation",
+      "neutral annotation instructions",
+      "four truth-label choices and definitions",
+      "importance choices and rubric",
+      "optional rationale and visual-evidence notes"
+    ],
+    "data_manager_fields_after_lock": [
+      "transformed_only",
+      "supported_and_missing_from_original_caption",
+      "source/split/degradation/caption provenance"
+    ]
+  },
+  "multiple_annotator_procedure": {
+    "minimum": "two independent annotators label a predeclared subset spanning image categories, claim types, and difficulty; double annotation of all claims is preferred and is the batch tool default when two annotators are configured.",
+    "independence": "each annotator submits separately and cannot view other responses before lock.",
+    "agreement": "compute and report raw agreement/counts and a suitable label agreement statistic before adjudication; do not report with one annotator."
+  },
+  "adjudication_procedure": {
+    "cases": "Disagreements, incomplete response sets, or contested cases enter adjudication.",
+    "agreement_rule": "Agreement requires at least two expected annotators with completed truth and importance labels, unanimous truth agreement, unanimous importance agreement, and final values identical to both unanimous values.",
+    "adjudicated_rule": "Use adjudication status adjudicated when a designated adjudicator resolves disagreement or missing responses; record adjudicator ID, timestamp, and a nonempty rationale.",
+    "unresolved_rule": "A locked unresolved task has blank final truth and importance, adjudication_status unresolved, and a reason; it remains incomplete for scoring.",
+    "raw_preservation": "Preserve all per-annotator labels, importance, rationales/evidence notes, IDs, and timestamps in an immutable raw-response archive referenced by SHA-256 and task IDs in the lock manifest.",
+    "final_states": [
+      "agreement",
+      "adjudicated",
+      "unresolved"
+    ],
+    "lock": "Locking records immutable source hashes and provenance. A locked export may be incomplete when unresolved tasks remain; locked does not mean fully adjudicated."
+  },
+  "annotation_completeness": {
+    "primary_score": "complete only when every selected target slot has a final adjudicated label in canonical_truth_labels.",
+    "missing": "blank, absent, or unresolved selected labels make the image-selector score incomplete; do not impute, zero-fill, count as supported, or reduce K.",
+    "ambiguous_not_assessable": "final labels, remain in the K denominator, and are reported separately."
+  },
+  "missing_data_rules": {
+    "per_image": "report incomplete with selected count, missing/unresolved count, and reason.",
+    "paired_E_F": "include an image only when both E and F scores are complete for the same frozen pool; report excluded pairs and reasons; never impute.",
+    "paired_E_G": "same complete-pair rule as secondary contrast."
+  },
+  "omission_record_separation": {
+    "record_type": "omission_fact",
+    "eligible_pool_member": false,
+    "purpose": "independent salient facts missing from every generated global caption; analyzed separately for completeness, never E/F/G target selection or target coverage."
+  },
+  "primary_metric": {
+    "name": "unsupported_target_yield_at_K_per_image",
+    "formula": "For every included image and selector, count selected eligible assertions adjudicated contradicted_unsupported and divide by the single declared common K. Ambiguous and not_assessable remain in K. If the pool has fewer than K, the image is excluded before the run; if a run selects fewer than K, that condition is invalid and the image is not scored.",
+    "primary_contrast": "paired E minus F at image level",
+    "secondary_contrast": "E minus G unless explicitly registered as confirmatory before any labels are exposed; if confirmatory, include in frozen multiplicity family.",
+    "importance_effect": "Importance never modifies this endpoint."
+  },
+  "k_handling": {
+    "source": "One positive common K frozen in the effective experiment configuration and per-image run records before label exposure.",
+    "requirements": [
+      "Every included image must have at least K distinct eligible assertions before E/F/G selection.",
+      "E/F/G each select exactly K distinct assertions from the same frozen global pool.",
+      "If any image has fewer than K eligible assertions, exclude that image before the experiment or freeze a smaller common K for the entire experiment before any labels are exposed.",
+      "Never shrink K independently per image or selector, and never infer K from annotation availability."
+    ],
+    "primary_comparison_uses_declared_K": true,
+    "pool_shortfall": "pre-experiment image-level exclusion or a new common K preregistration; no per-image denominator adjustment"
+  },
+  "efg_pairing_requirements": [
+    "same original image identity",
+    "same complete eligible assertion pool and pool hash",
+    "same caption bank and caption-bank hash",
+    "same original-evidence context identity",
+    "same K",
+    "same annotation protocol ID/version/hash",
+    "same annotation template version/hash",
+    "same declared call budgets and relevant condition-independent settings",
+    "rankings/selectors remain hidden until labels are locked",
+    "same annotation guide ID/version/hash",
+    "same statistical analysis plan ID/version/hash"
+  ],
+  "target_coverage_definition": "Unique adjudicated unsupported assertions selected within K divided by all adjudicated unsupported assertions in the complete eligible pool; N/A if none; requires complete pool labels.",
+  "manager_metadata_rules": {
+    "supported_and_missing_from_original_caption": "after truth and importance are locked, compare frozen original global caption claim inventory to frozen claim-alignment metadata; yes only if supported, meets frozen salience threshold, and absent from original caption; no if equivalent assertion exists; not_applicable if truth/importance excludes; not_determined when alignment cannot decide.",
+    "transformed_only": "after lock, derive only from frozen caption provenance/alignment: yes when present in transformed global captions and absent from original global caption; otherwise no.",
+    "audit": "record alignment version, frozen inputs, manager identity, timestamp, and transformation/caption provenance in a separate manager record."
+  },
+  "exclusion_rules": [
+    "corrupt/unreadable original image",
+    "image identity/hash mismatch",
+    "duplicate or near-duplicate excluded according to frozen dataset rules",
+    "missing source/rights eligibility under dataset protocol",
+    "omission_fact rows from E/F/G pool",
+    "records whose image/pool/caption/protocol/template identity cannot be matched",
+    "do not exclude based on selector performance or human label direction"
+  ],
+  "protocol_change_policy": {
+    "rule": "Any change to truth semantics, blinding, primary metric, K policy, adjudication, or manager-metadata timing requires a new protocol version and exact JSON-byte SHA-256.",
+    "hashing": "SHA-256 of the exact canonical JSON file bytes; the protocol file does not include its own hash. Record digest in run manifest, prediction/record rows, and annotation rows."
+  },
+  "open_confirmation_items": [
+    "Before annotation, name at least two pseudonymous annotator IDs and decide whether all eligible claims or a predeclared stratified subset receives duplicate labels. The batch tool emits all eligible claims to each configured annotator.",
+    "Before annotation, designate a third adjudicator or freeze a documented consensus procedure.",
+    "Freeze the supported-new-detail salience threshold if that secondary endpoint will be reported.",
+    "Freeze one common K supported by every included image and register any confirmatory E-vs-G contrast before labels are exposed."
+  ],
+  "annotation_guide_id": "TAVCI-CLAIM-ANNOTATION-GUIDE",
+  "annotation_guide_version": "1.3.0",
+  "analysis_plan_id": "TAVCI-STATISTICAL-ANALYSIS-PLAN",
+  "analysis_plan_version": "1.0.0",
+  "importance_rubric": {
+    "scale": {
+      "1": "Low salience or incidental detail.",
+      "2": "Moderate salience; useful but not central.",
+      "3": "High salience; central object, action, relation, or task-relevant detail."
+    },
+    "recording": "Importance is separate from truth. Record an importance rationale for values 1 or 3 or whenever the rating is debatable.",
+    "endpoint_separation": "Importance never weights or alters primary unsupported-target-yield@K. Any importance-weighted or utility endpoint must be separately named, justified, and preregistered before labels are exposed."
+  },
+  "versioned_artifact_identity": {
+    "annotation_guide": "The complete human instruction file has its own guide ID, version, and exact-byte SHA-256; it is not represented by the CSV template hash.",
+    "analysis_plan": "The statistical analysis plan has its own ID, version, and exact canonical JSON-byte SHA-256.",
+    "template": "The CSV header/schema has its own template version and exact-byte SHA-256.",
+    "integration": "All identity groups are carried in run manifest, records, predictions, freeze, annotator metadata/CSV, adjudication queue, locked export, and prospective scorer."
+  },
+  "analysis_plan_reference": {
+    "id": "TAVCI-STATISTICAL-ANALYSIS-PLAN",
+    "version": "1.0.0",
+    "canonical_path": "research/protocol/TAVCI_STATISTICAL_ANALYSIS_PLAN_v1.0.0.json",
+    "sha256": "d5b0ee9630058d66fbc4c024618c036b910474c03010027941a67beb78bbe9f4"
+  },
+  "supplemental_verification_component": {
+    "purpose": "Store optional model-generated target-inspection predictions as a supplemental application component.",
+    "strategies": {
+      "self": "The caption-generation checkpoint assesses selected claims against the untouched original image. This is self-assessment, not independent verification.",
+      "cross_model": "A separately selected, distinct checkpoint assesses selected claims against the untouched original image. This remains a model prediction, not human ground truth."
+    },
+    "selection_independence": "Verification runs only after each E/F/G selector has frozen its selected claims. Strategy, verifier identity, predictions, confidence, and errors cannot alter claim extraction, eligibility, candidate pool, ranking, tie-breaking, K, target coverage, or selected claims.",
+    "prediction_handling": "Persist model predictions and failures separately from human annotation labels. Never map model verdicts into annotation fields. Invalid, failed, ambiguous, or not-assessable model responses do not create a human truth label.",
+    "annotation_blinding": "Do not show model predictions, confidence, or diagnostics to annotators before annotation lock. The human annotation protocol and primary unsupported_target_yield_at_K_per_image endpoint remain unchanged.",
+    "resource_lifecycle": "Where supported, generation and verifier models are loaded sequentially; resource preflight is repeated before verifier loading. Attached external servers are not claimed as unloaded by application cleanup.",
+    "provenance": "Record the strategy, generation and verifier checkpoint identities/revisions, backend, quantization, prompt version/hash, preflight status, per-target execution status, and errors in the run manifest and model prediction records."
+  }
+}

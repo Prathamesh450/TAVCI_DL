@@ -1,0 +1,29 @@
+{
+  "schema": "tavci-phase29-offline-collector-v1",
+  "dataset_manifest": "research/TAVCI_Deep_Learning/phase31_benchmark_supervised/data/repope_image_manifest.jsonl",
+  "dataset_manifest_sha256": "45490741523d016b39558eeb5cf7564306fac670f29c49a0955ffc03d05c5eff",
+  "selected_images": 500,
+  "seed": 3101,
+  "caption_model_ids": [
+    "HuggingFaceTB/SmolVLM-Instruct"
+  ],
+  "model_revisions": {
+    "HuggingFaceTB/SmolVLM-Instruct": "bb436dc36521da6d8cf80a8fdeb12e6b2e323f81",
+    "google/owlv2-base-patch16-ensemble": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "caption_processor_ids": [
+    "HuggingFaceTB/SmolVLM-Instruct"
+  ],
+  "caption_prompt_sha256": "1dd1cc1c7f7da916753e6f822074ed813d6a13e02c86d0c8c3c9c5a65c9615bc",
+  "owl_model_id": "google/owlv2-base-patch16-ensemble",
+  "clip_model_id": "openai/clip-vit-base-patch32",
+  "feature_schema": "tavci-crn-features-v2",
+  "local_files_only": true,
+  "sequential_model_lifecycle": [
+    "HuggingFaceTB/SmolVLM-Instruct",
+    "google/owlv2-base-patch16-ensemble",
+    "openai/clip-vit-base-patch32"
+  ],
+  "human_labels_included": false
+}

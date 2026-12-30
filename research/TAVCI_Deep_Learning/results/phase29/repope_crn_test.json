@@ -1,0 +1,123 @@
+{
+  "accuracy": 0.9195979899497487,
+  "brier_score": 0.06337777734049485,
+  "calibrated": true,
+  "calibration_bins": 10,
+  "checkpoint_research_eligible": false,
+  "comparison_chart": "research\\TAVCI_Deep_Learning\\results\\phase29\\repope_crn_test_comparison.png",
+  "confusion_matrix": {
+    "fn": 53,
+    "fp": 11,
+    "tn": 195,
+    "tp": 537
+  },
+  "evaluation_split": "test",
+  "expected_calibration_error": 0.06538705595091447,
+  "f1_incorrect": 0.9437609841827768,
+  "held_out_ranking_comparison": {
+    "crn": {
+      "incorrect_claims": 590,
+      "n": 796,
+      "pr_auc_average_precision": 0.9839505901165513,
+      "recall_at_inspection_budgets": {
+        "1%": {
+          "incorrect_claims_found": 8,
+          "incorrect_claims_total": 590,
+          "k": 8,
+          "recall_at_k": 0.013559322033898305
+        },
+        "10%": {
+          "incorrect_claims_found": 79,
+          "incorrect_claims_total": 590,
+          "k": 80,
+          "recall_at_k": 0.13389830508474576
+        },
+        "20%": {
+          "incorrect_claims_found": 159,
+          "incorrect_claims_total": 590,
+          "k": 160,
+          "recall_at_k": 0.26949152542372884
+        },
+        "5%": {
+          "incorrect_claims_found": 40,
+          "incorrect_claims_total": 590,
+          "k": 40,
+          "recall_at_k": 0.06779661016949153
+        }
+      },
+      "roc_auc": 0.9636827381931874
+    },
+    "existing_tavci_hand_weighted": {
+      "reason": "legacy TAVCI priorities were not preserved in every exported feature row",
+      "status": "unavailable"
+    },
+    "instability_only": {
+      "incorrect_claims": 590,
+      "n": 796,
+      "pr_auc_average_precision": 0.7344656479446661,
+      "recall_at_inspection_budgets": {
+        "1%": {
+          "incorrect_claims_found": 5,
+          "incorrect_claims_total": 590,
+          "k": 8,
+          "recall_at_k": 0.00847457627118644
+        },
+        "10%": {
+          "incorrect_claims_found": 56,
+          "incorrect_claims_total": 590,
+          "k": 80,
+          "recall_at_k": 0.09491525423728814
+        },
+        "20%": {
+          "incorrect_claims_found": 117,
+          "incorrect_claims_total": 590,
+          "k": 160,
+          "recall_at_k": 0.19830508474576272
+        },
+        "5%": {
+          "incorrect_claims_found": 27,
+          "incorrect_claims_total": 590,
+          "k": 40,
+          "recall_at_k": 0.04576271186440678
+        }
+      },
+      "roc_auc": 0.5
+    },
+    "logistic_regression": {
+      "reason": "install scikit-learn",
+      "status": "unavailable"
+    },
+    "random_selection": {
+      "recall_at_inspection_budgets": {
+        "1%": {
+          "mean": 0.01003220338983051,
+          "std": 0.002073373280321673
+        },
+        "10%": {
+          "mean": 0.10051525423728813,
+          "std": 0.006506263748801951
+        },
+        "20%": {
+          "mean": 0.201264406779661,
+          "std": 0.00863001250122675
+        },
+        "5%": {
+          "mean": 0.04998983050847457,
+          "std": 0.004680533562200876
+        }
+      },
+      "repetitions": 1000
+    }
+  },
+  "label_sources": [
+    "repope_corrected_ground_truth"
+  ],
+  "model_inference_ms_per_claim": 0.10650150750679767,
+  "n": 796,
+  "pr_auc_average_precision": 0.9839505901165513,
+  "precision_incorrect": 0.9799270072992701,
+  "recall_incorrect": 0.9101694915254237,
+  "roc_auc": 0.9636827381931874,
+  "temperature": 0.9659619331359863,
+  "threshold": 0.5
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavci.local/schemas/local_standard_analyse_resource_policy_v1.schema.json",
+  "title": "TAVCI local Standard Qwen3B Analyse resource policy v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "policy_id", "scope", "minimum_available_ram_gib", "minimum_free_vram_gib", "windows_ram_reserve_gib", "maximum_inflight_requests", "maximum_resource_telemetry_age_seconds", "measure_before_and_after_request", "available_ram_includes_reclaimable_memory", "reserve_is_not_subtracted_twice"],
+  "properties": {
+    "schema": {"const": "tavci-local-standard-analyse-resource-policy-v1"},
+    "policy_id": {"const": "local-standard-qwen3b-analyse-ram3-v1"},
+    "scope": {"type": "object", "additionalProperties": false, "required": ["analysis_mode", "registry_key", "model_alias", "loopback_host", "port"], "properties": {"analysis_mode": {"const": "standard"}, "registry_key": {"const": "gguf-qwen2.5-vl-3b"}, "model_alias": {"const": "tavci-qwen2.5-vl-3b"}, "loopback_host": {"const": "127.0.0.1"}, "port": {"const": 8091}}},
+    "minimum_available_ram_gib": {"const": 3.0},
+    "minimum_free_vram_gib": {"const": 2.0},
+    "windows_ram_reserve_gib": {"const": 3.0},
+    "maximum_inflight_requests": {"const": 1},
+    "maximum_resource_telemetry_age_seconds": {"type": "number", "exclusiveMinimum": 0, "maximum": 30},
+    "measure_before_and_after_request": {"const": true},
+    "available_ram_includes_reclaimable_memory": {"const": true},
+    "reserve_is_not_subtracted_twice": {"const": true}
+  }
+}

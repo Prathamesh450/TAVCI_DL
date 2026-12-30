@@ -1,0 +1,156 @@
+{
+  "checkpoint_benefit_label_count_train": 2496,
+  "checkpoint_research_eligible": true,
+  "degradation_classification": {
+    "accuracy": 0.5833333333333334,
+    "confusion_matrix": [
+      [
+        0,
+        7,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        20,
+        3,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        22,
+        0,
+        4
+      ],
+      [
+        0,
+        15,
+        6,
+        5,
+        3
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        30
+      ]
+    ],
+    "n": 132,
+    "per_class": {
+      "0": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 11
+      },
+      "1": {
+        "f1": 0.5263157894736842,
+        "precision": 0.46511627906976744,
+        "recall": 0.6060606060606061,
+        "support": 33
+      },
+      "2": {
+        "f1": 0.721311475409836,
+        "precision": 0.6285714285714286,
+        "recall": 0.8461538461538461,
+        "support": 26
+      },
+      "3": {
+        "f1": 0.25000000000000006,
+        "precision": 0.45454545454545453,
+        "recall": 0.1724137931034483,
+        "support": 29
+      },
+      "4": {
+        "f1": 0.7894736842105263,
+        "precision": 0.6976744186046512,
+        "recall": 0.9090909090909091,
+        "support": 33
+      }
+    }
+  },
+  "enhancement_benefit": {
+    "complete_four_operator_rows": 132,
+    "recommendation": {
+      "benefit_threshold": 0.0,
+      "mean_benefit_mae": 0.05100550100176847,
+      "n": 132,
+      "predicted_no_enhancement_rate": 0.03787878787878788,
+      "single_operator_utility": {
+        "mean_oracle_benefit": 0.04017846908517998,
+        "mean_realized_selected_benefit": -0.0013472852261849876,
+        "mean_regret_to_oracle": 0.041525754311364974,
+        "n": 132,
+        "no_enhancement_rate": 0.03787878787878788,
+        "operator_selection_counts": {
+          "0": 84,
+          "1": 0,
+          "2": 17,
+          "3": 26,
+          "none": 5
+        },
+        "selected_operator_or_none_accuracy": 0.30303030303030304,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.4696969696969697
+      },
+      "target_no_enhancement_rate": 0.11363636363636363,
+      "top1_recommendation_accuracy_including_none": 0.30303030303030304,
+      "utility_at_supplied_threshold": {
+        "mean_oracle_benefit": 0.04017846908517998,
+        "mean_realized_selected_benefit": -0.0013472852261849876,
+        "mean_regret_to_oracle": 0.041525754311364974,
+        "n": 132,
+        "no_enhancement_rate": 0.03787878787878788,
+        "operator_selection_counts": {
+          "0": 84,
+          "1": 0,
+          "2": 17,
+          "3": 26,
+          "none": 5
+        },
+        "selected_operator_or_none_accuracy": 0.30303030303030304,
+        "threshold": 0.0,
+        "unhelpful_selection_rate": 0.4696969696969697
+      },
+      "validation_tuned_threshold": {
+        "candidate_threshold_count": 129,
+        "selected_threshold": 0.05913326144218445,
+        "selection_objective": "maximum_mean_realized_single_operator_benefit",
+        "validation_utility": {
+          "mean_oracle_benefit": 0.04017846908517998,
+          "mean_realized_selected_benefit": 0.004188274317350464,
+          "mean_regret_to_oracle": 0.03599019476782952,
+          "n": 132,
+          "no_enhancement_rate": 0.6515151515151515,
+          "operator_selection_counts": {
+            "0": 38,
+            "1": 0,
+            "2": 4,
+            "3": 4,
+            "none": 86
+          },
+          "selected_operator_or_none_accuracy": 0.25757575757575757,
+          "threshold": 0.05913326144218445,
+          "unhelpful_selection_rate": 0.12121212121212122
+        }
+      }
+    },
+    "regression": {
+      "mae": 0.05100550100176847,
+      "mse": 0.005135952784744161,
+      "n": 528
+    }
+  },
+  "evaluation_split": "validation",
+  "severity": {
+    "mae": 0.2076847790317102,
+    "mse": 0.0586808657450113,
+    "n": 132
+  },
+  "test_source_dataset": "Open Images V4 validation with Open Images Localized Narratives validation captions"
+}

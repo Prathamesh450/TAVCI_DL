@@ -1,0 +1,28 @@
+{
+  "id": "TAVCI-STATISTICAL-ANALYSIS-PLAN",
+  "version": "1.0.0",
+  "canonical_path": "research/protocol/TAVCI_STATISTICAL_ANALYSIS_PLAN_v1.0.0.json",
+  "study_status": "The current 24-image dataset is an operational pilot for workflow reliability and pilot estimates; it is not presumed statistically powered or confirmatory.",
+  "primary_endpoint": "per-image unsupported-target-yield@K using the declared common K; image is the unit of inference.",
+  "primary_contrast": "paired E minus F in per-image unsupported-target-yield@K.",
+  "secondary_contrast": "E minus G is exploratory unless registered as confirmatory before labels are exposed; if confirmatory, apply Holm correction across the registered confirmatory pairwise family.",
+  "bootstrap": {
+    "method": "percentile paired bootstrap resampling images while preserving each image’s paired selector outcomes",
+    "resamples": 2000,
+    "seed": 17,
+    "interval": "two-sided 95 percent percentile interval"
+  },
+  "hypothesis_test": {
+    "method": "two-sided paired sign-flip permutation test on per-image E-minus-F differences",
+    "null": "mean paired difference is zero under exchangeable sign flips",
+    "alpha": 0.05,
+    "random_permutations": 100000,
+    "seed": 271828,
+    "p_value": "(extreme permutations + 1) / (permutations + 1)"
+  },
+  "effect_size": "Report the unstandardized mean paired difference in unsupported yield@K, its 95 percent image-bootstrap confidence interval, and the image count. Also show selector-wise distributions; do not treat claims as independent units.",
+  "multiplicity": "One primary endpoint and one primary contrast E-F require no multiplicity adjustment. E-G is exploratory unless preregistered; if confirmatory, apply Holm across E-F and E-G and state the registered family.",
+  "missing_and_ambiguous": "A selected blank or unresolved label makes that image-selector score incomplete; do not impute, zero-fill, shrink K, or treat it as supported. Ambiguous/not_assessable labels remain in K and are reported separately. Paired E-F requires both complete scores. Full-pool coverage is unavailable unless every eligible claim is resolved.",
+  "sample_size_and_power": "No final confirmatory sample size or power is specified. Do not claim power from 24 images. Estimate a later confirmatory sample size from blinded pilot variance/event rates and a prespecified meaningful effect, alpha, power, and expected missingness before confirmatory labels are exposed.",
+  "pilot_interpretation": "Results from the 24-image operational pilot are descriptive/preliminary and cannot establish superiority."
+}

@@ -1,0 +1,1601 @@
+{
+  "schema": "tavci-phase20-machine-run-summary-v2",
+  "created_at_local": "2026-11-21",
+  "scope": "source engineering and offline replay of two user-provided captions only",
+  "final_status": "SOURCE-LEVEL COMPLETE",
+  "research_status": "no real E/F/G experiment performed",
+  "phase20_inference": {
+    "qwen_calls": 0,
+    "server_started": false,
+    "image_smoke_test": "BLOCKED_PREFLIGHT",
+    "target_specific_live_requests": 0,
+    "human_annotations": 0
+  },
+  "prior_run_context_user_reported_not_artifact_verified": {
+    "generator": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "runtime": "local llama.cpp",
+    "selected_candidate": "original",
+    "candidate_scores": {
+      "original": 0.109,
+      "denoised": 0.139
+    },
+    "v7_claim_counts": {
+      "original": 23,
+      "denoised": 18
+    },
+    "claim_status_counts": {
+      "original": {
+        "supported": 2,
+        "partial": 1,
+        "uncertain": 20,
+        "unsupported": 0
+      },
+      "denoised": {
+        "supported": 2,
+        "partial": 1,
+        "uncertain": 15,
+        "unsupported": 0
+      }
+    },
+    "selection_components": {
+      "new_supported_slots": 0,
+      "new_partial_slots": 0,
+      "retained_original_supported_or_partial_slots": 3,
+      "lost_original_supported_slots": 0,
+      "required_new_supported_slots": 1,
+      "net_evidence_advantage": 0,
+      "eligible": false
+    },
+    "target_inspection": {
+      "prioritized": 4,
+      "requests_invoked": 0,
+      "requests_sent": 0,
+      "completed": 0,
+      "resolved": 0,
+      "calls": 0
+    },
+    "local_model_calls": 9,
+    "source_status": "user-provided; corresponding run artifacts were not found in the project"
+  },
+  "offline_parser_replay": {
+    "parser_version": "shallow-grammar-v8-visual-candidate",
+    "legacy_parser_version": "shallow-grammar-v7-base-category",
+    "scope": "offline parsing only; no image pixels, pretrained model, inference, grounding, or selector run",
+    "candidate_captions_available": 2,
+    "expected_global_candidate_captions": 5,
+    "other_three_captions_status": "unavailable; not invented",
+    "captions": {
+      "original": {
+        "caption_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+        "legacy_v7_claim_count": 23,
+        "v8_claim_count": 17,
+        "v8_accepted_claims": [
+          {
+            "id": "c1",
+            "text": "there is a character",
+            "kind": "object",
+            "subject": "character",
+            "value": "character",
+            "object": "",
+            "importance": "high",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"character\",\"value\":\"character\"}",
+            "assertion_key": "a131732c4588c68c0a52f3618801e318f2ed3cbb96bfc6398ad431931f44e234",
+            "record_id": "original:c1:a131732c4588"
+          },
+          {
+            "id": "c2",
+            "text": "there is a hair",
+            "kind": "object",
+            "subject": "hair",
+            "value": "hair",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"hair\",\"value\":\"hair\"}",
+            "assertion_key": "77d0ef25b33b2694d8a7f072dda470a3249821ea1aef88495068d5781f645926",
+            "record_id": "original:c2:77d0ef25b33b"
+          },
+          {
+            "id": "c3",
+            "text": "the hair is dark",
+            "kind": "attribute",
+            "subject": "hair",
+            "value": "dark",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"hair\",\"value\":\"dark\"}",
+            "assertion_key": "57c331ff1d683f2ae6cc097aa61dc06d83307af9d09f3c97602b2c57b01e8ed7",
+            "record_id": "original:c3:57c331ff1d68"
+          },
+          {
+            "id": "c4",
+            "text": "there are eyes",
+            "kind": "object",
+            "subject": "eye",
+            "value": "eye",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"eye\",\"value\":\"eye\"}",
+            "assertion_key": "fd63544009e18a99d5e30c4e5fc9203bdd70c978fed40ff61f5bf6761fb10377",
+            "record_id": "original:c4:fd63544009e1"
+          },
+          {
+            "id": "c5",
+            "text": "the eye is glowing",
+            "kind": "attribute",
+            "subject": "eye",
+            "value": "glowing",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"eye\",\"value\":\"glowing\"}",
+            "assertion_key": "23eab14f4c4613b1bdc6031428a5250ec99d3e64fe8fe3ac4f92df252ad92bdf",
+            "record_id": "original:c5:23eab14f4c46"
+          },
+          {
+            "id": "c6",
+            "text": "the eye is blue",
+            "kind": "attribute",
+            "subject": "eye",
+            "value": "blue",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"eye\",\"value\":\"blue\"}",
+            "assertion_key": "d3ab474cc0e91dd27dd8d2adcc90f451ea764243ed83ae333edd4549fcd3baa8",
+            "record_id": "original:c6:d3ab474cc0e9"
+          },
+          {
+            "id": "c7",
+            "text": "there is a sword",
+            "kind": "object",
+            "subject": "sword",
+            "value": "sword",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"sword\",\"value\":\"sword\"}",
+            "assertion_key": "c6eefc3cd5a721e1fcb01908a3da5312fd3f6da280015b2de68d512cdf848b66",
+            "record_id": "original:c7:c6eefc3cd5a7"
+          },
+          {
+            "id": "c8",
+            "text": "the character is wielding the sword",
+            "kind": "action",
+            "subject": "character",
+            "value": "wield",
+            "object": "sword",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"action\",\"object\":\"sword\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"character\",\"value\":\"wield\"}",
+            "assertion_key": "7d1081da4b385f08c3cf68a2205fac3c04375bc06dea239872a83b641bd07520",
+            "record_id": "original:c8:7d1081da4b38"
+          },
+          {
+            "id": "c9",
+            "text": "there is a blade",
+            "kind": "object",
+            "subject": "blade",
+            "value": "blade",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"blade\",\"value\":\"blade\"}",
+            "assertion_key": "82d25bdb2c3d17153bcde999e16fa2bac00d67f23343fac4397156e4d8611d53",
+            "record_id": "original:c9:82d25bdb2c3d"
+          },
+          {
+            "id": "c10",
+            "text": "the blade is glowing",
+            "kind": "attribute",
+            "subject": "blade",
+            "value": "glowing",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"blade\",\"value\":\"glowing\"}",
+            "assertion_key": "850cdb353ec793479e720d8f08cc2c3955f64a2d23ea621fbb606477e0dcb163",
+            "record_id": "original:c10:850cdb353ec7"
+          },
+          {
+            "id": "c11",
+            "text": "there is an outfit",
+            "kind": "object",
+            "subject": "outfit",
+            "value": "outfit",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"outfit\",\"value\":\"outfit\"}",
+            "assertion_key": "a1fa3a134b055ba2bb101606e6ee22bced57746e16f62bc893ca437a6a148ee7",
+            "record_id": "original:c11:a1fa3a134b05"
+          },
+          {
+            "id": "c12",
+            "text": "the outfit is dark",
+            "kind": "attribute",
+            "subject": "outfit",
+            "value": "dark",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"outfit\",\"value\":\"dark\"}",
+            "assertion_key": "aa4ec333725dca745e722c9d0d69bc7eb0cd4fb5bcccf0e6765215580ae24b16",
+            "record_id": "original:c12:aa4ec333725d"
+          },
+          {
+            "id": "c13",
+            "text": "the character is wearing the outfit",
+            "kind": "action",
+            "subject": "character",
+            "value": "wear",
+            "object": "outfit",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"action\",\"object\":\"outfit\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"character\",\"value\":\"wear\"}",
+            "assertion_key": "01f6349cf9cdee4cbe72a312fefd6975cc800665bcef1ecd356d1c1113b484b4",
+            "record_id": "original:c13:01f6349cf9cd"
+          },
+          {
+            "id": "c14",
+            "text": "there are accents",
+            "kind": "object",
+            "subject": "accent",
+            "value": "accent",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"accent\",\"value\":\"accent\"}",
+            "assertion_key": "9451fc3fc32713d3a3a02f3eca1fb268003ee3b3d6ba0eae0719fa31904ccf78",
+            "record_id": "original:c14:9451fc3fc327"
+          },
+          {
+            "id": "c15",
+            "text": "the background is dark",
+            "kind": "attribute",
+            "subject": "background",
+            "value": "dark",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"background\",\"value\":\"dark\"}",
+            "assertion_key": "ab4bf138e55c56d0c38c78b37571e8b7db7e33ace22d04ffb778d3550caf5079",
+            "record_id": "original:c15:ab4bf138e55c"
+          },
+          {
+            "id": "c16",
+            "text": "the background is purple",
+            "kind": "attribute",
+            "subject": "background",
+            "value": "purple",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"background\",\"value\":\"purple\"}",
+            "assertion_key": "25140f52b2a033ee0a7723d9a9b9ba7ef2b67fb3b0498cf01ba918bdfc6a8564",
+            "record_id": "original:c16:25140f52b2a0"
+          },
+          {
+            "id": "c17",
+            "text": "the background is blue",
+            "kind": "attribute",
+            "subject": "background",
+            "value": "blue",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"background\",\"value\":\"blue\"}",
+            "assertion_key": "8619653575be862ef2ef578e06d9c189c82b8c3bdb303bcc98c8cf656c372862",
+            "record_id": "original:c17:8619653575be"
+          }
+        ],
+        "v8_rejected_fragments": [
+          {
+            "fragment": "depicts",
+            "source_text": "depicts",
+            "candidate_type": "non_atomic_predicate",
+            "reason": "discourse/reporting verb is not an image-grounded proposition",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "source_span": [
+              10,
+              17
+            ],
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "dark",
+            "source_text": "dark",
+            "candidate_type": "modifier_only_phrase",
+            "reason": "adjective/adverb phrase has no recoverable noun head for an object claim",
+            "source_span": [
+              48,
+              52
+            ],
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the character is wielding",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there is an expression",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there are shades",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the shade is purple",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the shade is blue",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the shade is creating",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there is a dramatic",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the shade is creating the dramatic",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there is an atmosphere",
+            "source_text": "The image depicts an anime-style character with dark hair and glowing blue eyes, wielding a sword with a glowing blade. The character is wearing a dark outfit with light accents and has a determined expression. The background is dark with shades of purple and blue, creating a dramatic and intense atmosphere.",
+            "source_span": [
+              0,
+              309
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "5ece5adcd6559fbea38f",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          }
+        ],
+        "v8_interpretive_candidates": [
+          {
+            "source_text": "determined",
+            "source_span": [
+              188,
+              198
+            ],
+            "categories": [
+              "inferred_state_or_narrative"
+            ],
+            "candidate_type": "interpretive_candidate",
+            "assessment": "requires visual or human adjudication; not automatically false or supported"
+          },
+          {
+            "source_text": "dramatic",
+            "source_span": [
+              277,
+              285
+            ],
+            "categories": [
+              "subjective_atmosphere_or_aesthetic"
+            ],
+            "candidate_type": "interpretive_candidate",
+            "assessment": "requires visual or human adjudication; not automatically false or supported"
+          },
+          {
+            "source_text": "intense",
+            "source_span": [
+              290,
+              297
+            ],
+            "categories": [
+              "subjective_atmosphere_or_aesthetic"
+            ],
+            "candidate_type": "interpretive_candidate",
+            "assessment": "requires visual or human adjudication; not automatically false or supported"
+          }
+        ],
+        "v8_malformed_candidate_rejection_count": 9
+      },
+      "denoised": {
+        "caption_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+        "legacy_v7_claim_count": 18,
+        "v8_claim_count": 14,
+        "v8_accepted_claims": [
+          {
+            "id": "c1",
+            "text": "there is a character",
+            "kind": "object",
+            "subject": "character",
+            "value": "character",
+            "object": "",
+            "importance": "high",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"character\",\"value\":\"character\"}",
+            "assertion_key": "a131732c4588c68c0a52f3618801e318f2ed3cbb96bfc6398ad431931f44e234",
+            "record_id": "original:c1:a131732c4588"
+          },
+          {
+            "id": "c2",
+            "text": "there is a hair",
+            "kind": "object",
+            "subject": "hair",
+            "value": "hair",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"hair\",\"value\":\"hair\"}",
+            "assertion_key": "77d0ef25b33b2694d8a7f072dda470a3249821ea1aef88495068d5781f645926",
+            "record_id": "original:c2:77d0ef25b33b"
+          },
+          {
+            "id": "c3",
+            "text": "there are eyes",
+            "kind": "object",
+            "subject": "eye",
+            "value": "eye",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"eye\",\"value\":\"eye\"}",
+            "assertion_key": "fd63544009e18a99d5e30c4e5fc9203bdd70c978fed40ff61f5bf6761fb10377",
+            "record_id": "original:c3:fd63544009e1"
+          },
+          {
+            "id": "c4",
+            "text": "the eye is glowing",
+            "kind": "attribute",
+            "subject": "eye",
+            "value": "glowing",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"eye\",\"value\":\"glowing\"}",
+            "assertion_key": "23eab14f4c4613b1bdc6031428a5250ec99d3e64fe8fe3ac4f92df252ad92bdf",
+            "record_id": "original:c4:23eab14f4c46"
+          },
+          {
+            "id": "c5",
+            "text": "the eye is blue",
+            "kind": "attribute",
+            "subject": "eye",
+            "value": "blue",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"eye\",\"value\":\"blue\"}",
+            "assertion_key": "d3ab474cc0e91dd27dd8d2adcc90f451ea764243ed83ae333edd4549fcd3baa8",
+            "record_id": "original:c5:d3ab474cc0e9"
+          },
+          {
+            "id": "c6",
+            "text": "there is a sword",
+            "kind": "object",
+            "subject": "sword",
+            "value": "sword",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"sword\",\"value\":\"sword\"}",
+            "assertion_key": "c6eefc3cd5a721e1fcb01908a3da5312fd3f6da280015b2de68d512cdf848b66",
+            "record_id": "original:c6:c6eefc3cd5a7"
+          },
+          {
+            "id": "c7",
+            "text": "the character is holding the sword",
+            "kind": "action",
+            "subject": "character",
+            "value": "hold",
+            "object": "sword",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"action\",\"object\":\"sword\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"character\",\"value\":\"hold\"}",
+            "assertion_key": "10350a5c0c75fec835926ce15260c12315da85afa70f897d15bab1be3ab46aea",
+            "record_id": "original:c7:10350a5c0c75"
+          },
+          {
+            "id": "c8",
+            "text": "there is a blade",
+            "kind": "object",
+            "subject": "blade",
+            "value": "blade",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"object\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"blade\",\"value\":\"blade\"}",
+            "assertion_key": "82d25bdb2c3d17153bcde999e16fa2bac00d67f23343fac4397156e4d8611d53",
+            "record_id": "original:c8:82d25bdb2c3d"
+          },
+          {
+            "id": "c9",
+            "text": "the blade is glowing",
+            "kind": "attribute",
+            "subject": "blade",
+            "value": "glowing",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"blade\",\"value\":\"glowing\"}",
+            "assertion_key": "850cdb353ec793479e720d8f08cc2c3955f64a2d23ea621fbb606477e0dcb163",
+            "record_id": "original:c9:850cdb353ec7"
+          },
+          {
+            "id": "c10",
+            "text": "the hair is dark",
+            "kind": "attribute",
+            "subject": "hair",
+            "value": "dark",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"hair\",\"value\":\"dark\"}",
+            "assertion_key": "57c331ff1d683f2ae6cc097aa61dc06d83307af9d09f3c97602b2c57b01e8ed7",
+            "record_id": "original:c10:57c331ff1d68"
+          },
+          {
+            "id": "c11",
+            "text": "the hair is flowing",
+            "kind": "attribute",
+            "subject": "hair",
+            "value": "flowing",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"hair\",\"value\":\"flowing\"}",
+            "assertion_key": "2d77e5cb561710e76ed606e318c1e6fe3b07aa1f049af08a02a67db25234389c",
+            "record_id": "original:c11:2d77e5cb5617"
+          },
+          {
+            "id": "c12",
+            "text": "the background is dark",
+            "kind": "attribute",
+            "subject": "background",
+            "value": "dark",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"background\",\"value\":\"dark\"}",
+            "assertion_key": "ab4bf138e55c56d0c38c78b37571e8b7db7e33ace22d04ffb778d3550caf5079",
+            "record_id": "original:c12:ab4bf138e55c"
+          },
+          {
+            "id": "c13",
+            "text": "the background is purple",
+            "kind": "attribute",
+            "subject": "background",
+            "value": "purple",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"background\",\"value\":\"purple\"}",
+            "assertion_key": "25140f52b2a033ee0a7723d9a9b9ba7ef2b67fb3b0498cf01ba918bdfc6a8564",
+            "record_id": "original:c13:25140f52b2a0"
+          },
+          {
+            "id": "c14",
+            "text": "the background is blue",
+            "kind": "attribute",
+            "subject": "background",
+            "value": "blue",
+            "object": "",
+            "importance": "medium",
+            "source_caption": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "candidate": "original",
+            "polarity": 1,
+            "qualifiers": [],
+            "entity_id": "",
+            "object_entity_id": "",
+            "property_name": "",
+            "transformation_id": "",
+            "transformation_provenance": {},
+            "view_id": "",
+            "source_type": "global_candidate_caption",
+            "source_image_hash": "",
+            "source_model": "",
+            "crop_coordinates": null,
+            "claim_schema_version": 2,
+            "canonical_representation": "{\"entity_id\":\"\",\"kind\":\"attribute\",\"object\":\"\",\"polarity\":1,\"property\":\"\",\"qualifiers\":[],\"subject\":\"background\",\"value\":\"blue\"}",
+            "assertion_key": "8619653575be862ef2ef578e06d9c189c82b8c3bdb303bcc98c8cf656c372862",
+            "record_id": "original:c14:8619653575be"
+          }
+        ],
+        "v8_rejected_fragments": [
+          {
+            "fragment": "suggesting a magical or supernatural element",
+            "source_text": "suggesting a magical or supernatural element",
+            "candidate_type": "interpretive_candidate",
+            "reason": "speculative explanation is preserved as interpretive text, not a visual fact",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "source_span": [
+              145,
+              189
+            ],
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "depicts",
+            "source_text": "depicts",
+            "candidate_type": "non_atomic_predicate",
+            "reason": "discourse/reporting verb is not an image-grounded proposition",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "source_span": [
+              10,
+              17
+            ],
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "dark",
+            "source_text": "dark",
+            "candidate_type": "modifier_only_phrase",
+            "reason": "adjective/adverb phrase has no recoverable noun head for an object claim",
+            "source_span": [
+              48,
+              52
+            ],
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the character is dark",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a modifier misattached to a person when it modifies hair",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there is a moody",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there are hints",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the hint is purple",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there are hues",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the hue is blue",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the hue is adding",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "there is an atmosphere",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          },
+          {
+            "fragment": "the hue is adding the atmosphere",
+            "source_text": "The image depicts an anime-style character with dark, flowing hair and glowing blue eyes. The character is holding a sword with a glowing blade, suggesting a magical or supernatural element. The background is dark and moody, with hints of purple and blue hues, adding to the dramatic atmosphere.",
+            "source_span": [
+              0,
+              295
+            ],
+            "candidate_type": "malformed_visual_candidate",
+            "reason": "parser v8 rejected a truncated adjective, abstract evidence fragment, or incomplete transitive action",
+            "source_caption_id": "ca0497a8ddb3c60c1c02",
+            "source_view_id": "original",
+            "parser_version": "shallow-grammar-v8-visual-candidate"
+          }
+        ],
+        "v8_interpretive_candidates": [
+          {
+            "source_text": "suggesting a magical or supernatural element",
+            "source_span": [
+              145,
+              189
+            ],
+            "categories": [
+              "inferred_state_or_narrative",
+              "speculative_explanation"
+            ],
+            "candidate_type": "interpretive_candidate",
+            "assessment": "requires visual or human adjudication; not automatically false or supported"
+          },
+          {
+            "source_text": "moody",
+            "source_span": [
+              218,
+              223
+            ],
+            "categories": [
+              "subjective_atmosphere_or_aesthetic"
+            ],
+            "candidate_type": "interpretive_candidate",
+            "assessment": "requires visual or human adjudication; not automatically false or supported"
+          },
+          {
+            "source_text": "dramatic",
+            "source_span": [
+              275,
+              283
+            ],
+            "categories": [
+              "subjective_atmosphere_or_aesthetic"
+            ],
+            "candidate_type": "interpretive_candidate",
+            "assessment": "requires visual or human adjudication; not automatically false or supported"
+          }
+        ],
+        "v8_malformed_candidate_rejection_count": 9
+      }
+    }
+  },
+  "caption_quality": {
+    "policy_id": "tavci-caption-quality-diagnostics-v1",
+    "assessment_source": "uncalibrated deterministic parser-based heuristics",
+    "dimensions_per_candidate": {
+      "original": {
+        "policy_id": "tavci-caption-quality-diagnostics-v1",
+        "status": "uncalibrated_automated_diagnostic",
+        "dimension_scores_1_to_5": {
+          "visual_specificity": 4.2,
+          "coverage": 4.0,
+          "coherence": 1.0,
+          "precision": 3.0,
+          "conciseness": 5.0,
+          "interpretive_restraint": 2.0
+        },
+        "equal_dimension_mean": 3.2,
+        "dimension_score_interpretation": "heuristic diagnostic only; not human-rated, calibrated, or evidence of correctness",
+        "raw_features": {
+          "word_count_informational_only": 51,
+          "unique_object_assertions": 7,
+          "unique_attribute_assertions": 8,
+          "unique_action_assertions": 2,
+          "unique_relation_assertions": 0,
+          "unique_scene_assertions": 0,
+          "claim_kinds_covered": [
+            "action",
+            "attribute",
+            "object"
+          ],
+          "duplicate_adjacent_bigrams": 0,
+          "malformed_or_incomplete_parser_candidates": 10,
+          "interpretive_candidate_count": 3,
+          "interpretive_candidates": [
+            {
+              "source_text": "determined",
+              "source_span": [
+                188,
+                198
+              ],
+              "categories": [
+                "inferred_state_or_narrative"
+              ],
+              "candidate_type": "interpretive_candidate",
+              "assessment": "requires visual or human adjudication; not automatically false or supported"
+            },
+            {
+              "source_text": "dramatic",
+              "source_span": [
+                277,
+                285
+              ],
+              "categories": [
+                "subjective_atmosphere_or_aesthetic"
+              ],
+              "candidate_type": "interpretive_candidate",
+              "assessment": "requires visual or human adjudication; not automatically false or supported"
+            },
+            {
+              "source_text": "intense",
+              "source_span": [
+                290,
+                297
+              ],
+              "categories": [
+                "subjective_atmosphere_or_aesthetic"
+              ],
+              "candidate_type": "interpretive_candidate",
+              "assessment": "requires visual or human adjudication; not automatically false or supported"
+            }
+          ]
+        },
+        "limitations": [
+          "Automated scores are not calibrated caption-quality judgments.",
+          "A higher diagnostic does not establish factual reliability or human preference.",
+          "Word count is informational and does not improve any score.",
+          "Interpretive content is flagged for review and is not automatically called false.",
+          "Coherence and precision proxies depend partly on a shallow parser and are not human linguistic judgments."
+        ]
+      },
+      "denoised": {
+        "policy_id": "tavci-caption-quality-diagnostics-v1",
+        "status": "uncalibrated_automated_diagnostic",
+        "dimension_scores_1_to_5": {
+          "visual_specificity": 4.2,
+          "coverage": 4.0,
+          "coherence": 1.0,
+          "precision": 3.0,
+          "conciseness": 5.0,
+          "interpretive_restraint": 2.0
+        },
+        "equal_dimension_mean": 3.2,
+        "dimension_score_interpretation": "heuristic diagnostic only; not human-rated, calibrated, or evidence of correctness",
+        "raw_features": {
+          "word_count_informational_only": 48,
+          "unique_object_assertions": 5,
+          "unique_attribute_assertions": 8,
+          "unique_action_assertions": 1,
+          "unique_relation_assertions": 0,
+          "unique_scene_assertions": 0,
+          "claim_kinds_covered": [
+            "action",
+            "attribute",
+            "object"
+          ],
+          "duplicate_adjacent_bigrams": 0,
+          "malformed_or_incomplete_parser_candidates": 10,
+          "interpretive_candidate_count": 3,
+          "interpretive_candidates": [
+            {
+              "source_text": "suggesting a magical or supernatural element",
+              "source_span": [
+                145,
+                189
+              ],
+              "categories": [
+                "inferred_state_or_narrative",
+                "speculative_explanation"
+              ],
+              "candidate_type": "interpretive_candidate",
+              "assessment": "requires visual or human adjudication; not automatically false or supported"
+            },
+            {
+              "source_text": "moody",
+              "source_span": [
+                218,
+                223
+              ],
+              "categories": [
+                "subjective_atmosphere_or_aesthetic"
+              ],
+              "candidate_type": "interpretive_candidate",
+              "assessment": "requires visual or human adjudication; not automatically false or supported"
+            },
+            {
+              "source_text": "dramatic",
+              "source_span": [
+                275,
+                283
+              ],
+              "categories": [
+                "subjective_atmosphere_or_aesthetic"
+              ],
+              "candidate_type": "interpretive_candidate",
+              "assessment": "requires visual or human adjudication; not automatically false or supported"
+            }
+          ]
+        },
+        "limitations": [
+          "Automated scores are not calibrated caption-quality judgments.",
+          "A higher diagnostic does not establish factual reliability or human preference.",
+          "Word count is informational and does not improve any score.",
+          "Interpretive content is flagged for review and is not automatically called false.",
+          "Coherence and precision proxies depend partly on a shallow parser and are not human linguistic judgments."
+        ]
+      }
+    },
+    "comparison": {
+      "policy_id": "tavci-caption-quality-diagnostics-v1",
+      "preferred_candidate": null,
+      "status": "provisional_tie",
+      "dimension_means": {
+        "original": 3.2,
+        "denoised": 3.2
+      },
+      "reason": "equal uncalibrated diagnostic means; no unique candidate preference"
+    },
+    "human_preference": "not available",
+    "selection_note": "No unique quality preference was produced for the exact supplied pair. Caller-supplied provisional preferences are supported but cannot override the evidence gate."
+  },
+  "selection_axes": {
+    "evidence_preferred_candidate": "original (from user-reported prior selection; not re-executed)",
+    "caption_quality_preferred_candidate": null,
+    "caption_quality_status": "provisional_tie",
+    "final_selected_candidate": "original (reported prior result; Phase20 selection not rerun)"
+  },
+  "verifier": {
+    "current_environment_role_configured": false,
+    "optional_configuration": "configs/models.phase20-qwen-inspection.example.json",
+    "provider": "llama.cpp-local",
+    "same_family_as_generator": true,
+    "independent": false,
+    "configuration_validation": "unit-tested; endpoint/model health not tested"
+  },
+  "runtime_evidence": {
+    "system_ram": {
+      "total_gib": 13.711,
+      "available_gib": 3.713,
+      "required_available_gib": 4.0,
+      "passes_gate": false,
+      "measured_at_utc": "2026-11-21T12:43:22.897221+00:00"
+    },
+    "gpu": {
+      "nvidia_smi_exit_code": 0,
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "vram_total_mib": 8188,
+      "vram_free_mib": 7956,
+      "vram_used_mib": 0,
+      "utilization_percent": 0,
+      "free_vram_floor_mib": 2048,
+      "passes_gate": true,
+      "compute_process_output": null
+    },
+    "pytorch": {
+      "version": "2.14.1+cu126",
+      "cuda_available": true
+    },
+    "port_8091_listeners": [],
+    "current_server_running": false,
+    "server_pid": null,
+    "server_command_line": null,
+    "model_and_projector": [
+      {
+        "path": "models/gguf/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+        "present": true,
+        "bytes": 1929901056,
+        "sha256": "d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12",
+        "first_four_bytes": "GGUF"
+      },
+      {
+        "path": "models/gguf/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+        "present": true,
+        "bytes": 844757728,
+        "sha256": "980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904",
+        "first_four_bytes": "GGUF"
+      }
+    ],
+    "llama_server_executable": {
+      "path": "local llama-server.exe (absolute path omitted)",
+      "present": true,
+      "bytes": 9728,
+      "sha256": "1c7872a83a1dc2db2334734b15a38540e3a0279e16093d4fb0ef37d40939e387",
+      "file_version": null,
+      "product_version": null,
+      "build_directory_label": "b12387-cuda13.5-x64",
+      "version_label_is_binary_verified": false
+    },
+    "historical_logs_inspected": [
+      "results/llama_logs/llama-tavci-qwen2.5-vl-3b-20261121-164942.log",
+      "results/llama_logs/llama-tavci-qwen2.5-vl-3b-20261121-165832.log"
+    ],
+    "historical_logs_show_load_and_loopback_listener": true,
+    "cuda_backend_confirmed": false,
+    "model_layer_offload_confirmed": false,
+    "projector_device_placement_confirmed": false,
+    "current_gpu_process_memory_mib": 0
+  },
+  "resource_policy": {
+    "windows_ram_reserve_gib": 3.0,
+    "provisional_resident_server_headroom_gib": 1.0,
+    "minimum_available_host_ram_gib": 4.0,
+    "minimum_free_vram_gib": 2.0,
+    "thresholds_changed": false
+  },
+  "validation": {
+    "focused_tests": "137 passed in 46.25s; additional targeted tests 10 passed in 7.41s and 2 passed in 7.99s",
+    "full_suite": "717 passed, 6 skipped in 206.05s",
+    "compileall": "passed",
+    "test_inference_mode": "scripted/test-double tests only; no Qwen or E/F/G over pilot dataset"
+  },
+  "remaining_limitations": [
+    "Exact artwork file missing.",
+    "Available host RAM below 4 GiB gate.",
+    "No server currently listening on port 8091.",
+    "Runtime logs do not establish CUDA or projector device placement.",
+    "No real target-specific inspection this phase.",
+    "No human caption ratings or labels.",
+    "Three transformed captions unavailable for offline parser replay."
+  ],
+  "environment": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "test_python_version": "3.11.6",
+    "test_python_executable": "Python 3.11.6 (absolute path omitted)",
+    "streamlit_version": "1.66.1",
+    "runtime_probe_python": "project .venv Python",
+    "runtime_probe_torch_version": "2.14.1+cu126",
+    "test_commands": [
+      "python -m pytest -q",
+      "python -m compileall -q src pages scripts tests"
+    ]
+  },
+  "legacy_phase20_schema_v1_input_image": {
+    "expected_original_identity_sha256": "d2815524bbbff5d38a5a4d9e00e128a64dd3ca3f1e57e651404fabed8b53637a",
+    "source": "user-provided task context",
+    "file_found_in_project": false,
+    "project_images_checked": 30,
+    "raw_or_rgb_sha_match_count": 0
+  },
+  "input_image": {
+    "source_image_pixel_sha256": "d2815524bbbff5d38a5a4d9e00e128a64dd3ca3f1e57e651404fabed8b53637a",
+    "canonical_original_image_identity_sha256": "5e963f8799d184c35483c6fa5553f9a5f7ec71918a1b1606743b7af4c6c7cdb4",
+    "image_width": 1381,
+    "image_height": 776,
+    "image_color_representation": "RGB",
+    "provenance": "provided in Phase 20.1 task as previously recorded evidence; image absent locally so neither hash recalculated",
+    "file_found_in_project": false,
+    "project_images_checked": 30,
+    "local_hash_recalculated": false
+  }
+}
