@@ -21,7 +21,7 @@ git add -A
 git status --short
 git diff --cached --stat
 git commit -m "Prepare TAVCI academic submission"
-git remote add origin https://github.com/OWNER/REPOSITORY.git
+git remote add origin https://github.com/Prathamesh450/TAVCI_DL.git
 git push -u origin main
 ~~~
 
